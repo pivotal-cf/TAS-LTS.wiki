@@ -1,4 +1,3 @@
-#+TITLE: Curriculum
 ** [[file:Curriculum * Miscellaneous Links.org][Curriculum * Miscellaneous Links]]
 ** [[file:Curriculum * North Star.org][Curriculum * North Star]]
 ** [[Curriculum * Quick Reference Guides + Ecosystem]]
