@@ -1,0 +1,7 @@
+- Notes / tips
+    - No need to run the `catalyst` pipeline on your local Concourse installation; the resources in the pipeline would still point to the canonical sources of the resources and could create conflict if both a local installation and the one running on `cf-denver.com` are running concurrently
+    - If the tests aren't working in your IntelliJ instance, see if you need to edit your project settings and set the required environment variables for things like `CHROME_BINARY_PATH`
+    - It is common for developers to capture as much of their workflow in scripts as possible, both for the sake of saving time but also as a way to document certain processes. In your journey through `cf-onboarding`, you should have been taught about setting your pipeline--notice that `catalyst` contains a script for performing this action: `ci/scripts/set-pipeline.sh`. Especially relevant are the additional steps that this script performs that you __weren't__ taught in `cf-onboarding`.
+- References
+    - [GitHub repo](https://github.com/pivotal-cf/catalyst)
+    - [App Metrics Maintenance Mode Videos](https://drive.google.com/drive/u/1/folders/1v8jze0GjW8u1_01Z4OjzgqMxwQHIedC3)

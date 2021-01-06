@@ -1,0 +1,9 @@
+- Brief overview / notes from Log Store context meeting with John McBride, one of the former members of the team
+    - Log Store is similar to Prometheus, but for logs
+    - It has an InfluxDB backend
+    - Logs from Log Store can be found in the **LOGS** tab on the bottom of App Metrics
+    - Log Store was originally going to be its own deployment, but has since been absorbed into App Metrics as a set of nodes (3 xlarge VMs by default, but can be scaled up during initial deployment of App Metrics)
+- References
+    - [Repository](https://github.com/pivotal/log-store-release)
+    - [Context doc](https://docs.google.com/document/d/1bK3Hs7A4pYF_MxsNsGKdyGqMI0i9_eIT_D9WHuw21sw/edit#heading=h.viddevg8xjl7)
+    - [Videos](https://drive.google.com/drive/u/0/folders/1dCo7qWysaGg5jyZQymb0eZQIVYVE0uYR)

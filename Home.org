@@ -1,5 +1,7 @@
 Welcome to the TAS-LTS wiki! See the links below for quick reference guides and explanations for the TAS ecosystem.
 
+** [[Curriculum]]
+
 ** [[file:Curriculum * Miscellaneous Links.org][Curriculum * Miscellaneous Links]]
 ** [[file:Curriculum * North Star.org][Curriculum * North Star]]
 ** [[Curriculum * Quick Reference Guides + Ecosystem]]
