@@ -1,4 +1,3 @@
-#+TITLE: Curriculum * Miscellaneous Links
 * [What is required](https://docs.google.com/document/d/1n6Jfnl2wbutZ5ks-pm2Lbq_h3NCDfBtkrm_cwLHBqv4/edit)
 * [Tile dev guide](https://docs.pivotal.io/tiledev/2-6/property-template-references.html)
 * [OpsMan API ref](https://docs.pivotal.io/platform/2-8/opsman-api/#the-basics)
