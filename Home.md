@@ -5,4 +5,4 @@ as he became reacquainted with the most relevant knowledge
 of the underlying TAS components / ecosystem.
 Enjoy, and good luck.
 
-** [[Curriculum]]
+## [[Curriculum]]
