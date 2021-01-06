@@ -1,0 +1,10 @@
+- How will changes I make get applied to production AppMetrics?
+    - [git-triggered job example](https://concourse-ci.org/git-trigger-example.html)
+        - When you push changes to a branch that is watched by Concourse, it will trigger a test / build that will be run through various environments to ensure the viability of the change
+        - https://concourse.cf-denver.com/teams/healthwatch/pipelines/catalyst
+- How will I use Concourse in the process of answering a support ticket and making changes to the [[App Metrics Product]]?
+    - [Introduction to Concourse](https://concoursetutorial.com/#getting-started)
+- What is Continuous Integration (CI)?
+    - [What is Continuous Integration?](https://www.youtube.com/watch?v=1er2cjUq1UI)
+- How does Concourse implement CI?
+    - [A Pivotal Introduction to Concourse CI](https://www.youtube.com/watch?v=0bi_EWzhPvs)
