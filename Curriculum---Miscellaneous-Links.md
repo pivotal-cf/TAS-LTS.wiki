@@ -1,4 +1,3 @@
-- [What is required](https://docs.google.com/document/d/1f89T6egRPwVLmJLnF7USVlpSATCAO95nPOde_3KY9Is/edit)
 - [Tile dev guide](https://docs.pivotal.io/tiledev/2-6/property-template-references.html)
 - [OpsMan API ref](https://docs.pivotal.io/platform/2-8/opsman-api/#the-basics)
 - [Tobs LTS Tracker](https://www.pivotaltracker.com/n/projects/2468309)
