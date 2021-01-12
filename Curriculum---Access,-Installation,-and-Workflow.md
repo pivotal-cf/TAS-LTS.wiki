@@ -29,6 +29,9 @@
         - Interrupt.ist slack bot, pair.ist
         - Okta access for Pivotal VPN until Toolsmiths moves onto VMware VPN
     - If she replies back that any of these requests are outside of her responsibility, contact John Cornish (jcornish@vmware.com or @jcornish on Slack) to have this list updated to not be a nuisance to her
+    - Request access to the following Pivotal Tracker projects:
+        - https://www.pivotaltracker.com/n/projects/2468309
+        - https://www.pivotaltracker.com/n/projects/2484496
 - Installation
     - Workspace setup
         - Our tooling and guides assume the following convention: all repositories should be cloned under `~/workspace`, unless otherwise specified
