@@ -13,6 +13,9 @@
                 - https://github.com/pivotal-cf/catalyst
             - Log Store
                 - https://github.com/pivotal/log-store-release
+            - Metric Store
+                - https://github.com/cloudfoundry/metric-store-rampup
+                - https://github.com/orgs/cloudfoundry/teams/cf-metric-store
         - GitHub orgs and corresponding teams
             - `pivotal-cf` org and `denver` team
             - `pivotal` org and `All-Pivotal` team
