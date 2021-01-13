@@ -1,6 +1,0 @@
-- Claiming an OpsMan with Toolsmiths and using its BOSH Director for your BOSH experimentation
-    - Get Toolsmiths API token from the `Shared-PCF Metrics/toolsmiths-api-token` shared LastPass folder
-    - Use `smith` CLI with that token to list environments and claim one
-    - Take the `.json` file of your newly claimed environment and place it in a `claimed` folder __somewhere__ inside `denver-locks` (doesn't much matter where; it just needs to follow this convention). Don't commit it though
-    - Run `pcf-target YOUR-ENV` where `YOUR-ENV` is the environment you just claimed
-    - Tada, now we should have a BOSH via this newly claimed TAS environment. Let's do some stuff
