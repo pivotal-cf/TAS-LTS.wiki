@@ -36,6 +36,7 @@
     - Workspace setup
         - Our tooling and guides assume the following convention: all repositories should be cloned under `~/workspace`, unless otherwise specified
         - Some guides and tools go so far as to assume that your username is the generic `pivotal`, from the days of old in which we all used shared iMacs in a pairing setup in offices, thus some guides will refer to `/Users/pivotal/workspace`. If this is the case, don't let it trip you up; simply replace `pivotal` with your username or use the standard *nix convention of `$HOME/workspace` or `~/workspace`
+        - You may want to follow GitHub's guide on [Connecting to GitHub with SSH](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/connecting-to-github-with-ssh) to make the process of cloning repositories easier
     - For a streamlined install experience...
 
         ```shell

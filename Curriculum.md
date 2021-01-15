@@ -5,4 +5,5 @@
 - [[Curriculum - Tangible Learning Goals and Progress Check]]
 - [[Curriculum - App Metrics Notes and References]]
 - [[Curriculum - Log Store]]
+- [[Curriculum - Metric Store]]
 - [[Curriculum - How Do I Handle a Support Request?]]
