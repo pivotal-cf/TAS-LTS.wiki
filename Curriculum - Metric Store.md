@@ -1,0 +1,20 @@
+- This feels familiar... what is Metric Store's API based on?
+    - It is built on InfluxDB and Golang, much like Log Store.
+    - Ingress is similar to Log Store's ingress and conforms to the Loggregator Firehose API.
+    - Egress is a subset of the Prometheus API.
+- What are the similarities and differences between Log Store and Metric Store?
+    - The two share some code, and originally were based on much the same code base. They are still similar on the ingress side, but more different on the egress side (see above).
+- What are we responsible for supporting?
+    - Support is only expected for the TAS side of the product. There is also an open-source version of Metric Store, but that is supported (or not) by the community.
+- Why did we create our own Prometheus-compatible metric store instead of relying on Prometheus itself?
+    - In short, to unite the observability component teams around a common system because they had all diverged and found different infrastructure to meet their specific needs. Also, Metric Store was intended to solve the problems of security and scalability, providing mTLS & UAA authentication and Highly Available multi-node deployment.
+- References, teams, and repos
+    - [Context doc](https://docs.google.com/document/d/1uRMdK0mXipDQrdSHkE6Ht6XeFMFGseazt0DKVQ_RFCA/edit#heading=h.q5t40asolfxu)
+    - https://github.com/orgs/cloudfoundry/teams/cf-metric-store
+    - https://github.com/cloudfoundry/metric-store-rampup
+    - https://github.com/cloudfoundry/metric-store-release
+    - https://github.com/cloudfoundry/metric-store-dotfiles
+        - Note: Linux-oriented
+    - https://github.com/cloudfoundry/metric-store-ci
+        - Note: mostly on cf-denver except for pipelines that required newer features
+            - [ ] Figure out what's running where and document it here
