@@ -18,6 +18,8 @@
     - Just push! Between the GitHub actions that take place in the repository and the pipeline on Runway, a release is automatically created after each code push to `develop`
 - How can I scale Log Store?
     - Log Store can be vertically scaled by allocating more resources to each VM, but can only be horizontally scaled at initial install time. This is because of how sharding is implemented within Log Store, which would be disrupted by a change in the number of VMs.
+- Can I move or transfer the data?
+    - Unfortunately, there is currently no supported way to transfer / re-import data. However, to preserve historical data, you can use the `app-metrics` download endpoint to get a zip file containing all the logs before re-installing.
 - What else is used with Log Store?
     - Nothing. Just App Metrics.
 - How are logs stored across shards?
