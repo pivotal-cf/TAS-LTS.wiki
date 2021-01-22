@@ -32,6 +32,7 @@
     - Request access to the following Pivotal Tracker projects:
         - https://www.pivotaltracker.com/n/projects/2468309
         - https://www.pivotaltracker.com/n/projects/2484496
+    - Request access to the `appwatch` GCP Project. **Tip:** Someone with owner permissions, such as a more senior member of the team, can get you much quicker access to this than you'd get from a support ticket.
 - Installation
     - Workspace setup
         - Our tooling and guides assume the following convention: all repositories should be cloned under `~/workspace`, unless otherwise specified
