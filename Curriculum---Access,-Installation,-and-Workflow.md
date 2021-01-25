@@ -32,6 +32,7 @@ o	https://drive.google.com/drive/u/1/folders/1v8jze0GjW8u1_01Z4OjzgqMxwQHIedC3
     - Open HelpNow ticket
         - LastPass access to `Shared-PCF Metrics`
         - VMware Slack workspace
+    - Go to https://vmware.interrupt.ist/login, sign in with slack, select VMWare workspace and push Allow button.
         - Interrupt.ist slack bot, pair.ist
         - Okta access for Pivotal VPN until Toolsmiths moves onto VMware VPN
     - If she replies back that any of these requests are outside of her responsibility, contact John Cornish (jcornish@vmware.com or @jcornish on Slack) to have this list updated to not be a nuisance to her
