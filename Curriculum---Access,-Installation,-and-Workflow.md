@@ -19,7 +19,7 @@
         - GitHub orgs and corresponding teams
             - `pivotal-cf` org and `denver` team
             - `pivotal` org and `All-Pivotal` team
-    - //TBD:(Check, if the google account by VMWare e-mail should be created) Open HelpNow ticket.
+    - TBD:(Check, if the google account by VMWare e-mail should be created) Open HelpNow ticket.
         - Request access to VMware GSuite
     - Open the following links, request access and reach out to Piper. 
         https://drive.google.com/drive/u/1/folders/1dCo7qWysaGg5jyZQymb0eZQIVYVE0uYR
@@ -31,6 +31,7 @@ o	https://drive.google.com/drive/u/1/folders/1v8jze0GjW8u1_01Z4OjzgqMxwQHIedC3
         - Official VMware-owned/created LastPass account
     - Open HelpNow ticket
         - LastPass access to `Shared-PCF Metrics`
+    - TBD(The steps should be described)
         - VMware Slack workspace
     - Go to https://vmware.interrupt.ist/login, sign in with slack, select VMWare workspace and push Allow button.
         - Interrupt.ist slack bot, pair.ist
