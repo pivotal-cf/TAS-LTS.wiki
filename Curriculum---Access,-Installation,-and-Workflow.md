@@ -19,6 +19,7 @@
         - GitHub orgs and corresponding teams
             - `pivotal-cf` org and `denver` team
             - `pivotal` org and `All-Pivotal` team
+    - //TBD:(Check, if the google account by VMWare e-mail should be created) Open HelpNow ticket.
         - Request access to VMware GSuite
         - ...and GSuite folders
             - Observability > Projects > App Metrics > Maintenance Mode
