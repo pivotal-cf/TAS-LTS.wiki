@@ -21,6 +21,9 @@
             - `pivotal` org and `All-Pivotal` team
     - //TBD:(Check, if the google account by VMWare e-mail should be created) Open HelpNow ticket.
         - Request access to VMware GSuite
+    - Open the following links, request access and reach out to Piper. 
+        https://drive.google.com/drive/u/1/folders/1dCo7qWysaGg5jyZQymb0eZQIVYVE0uYR
+o	https://drive.google.com/drive/u/1/folders/1v8jze0GjW8u1_01Z4OjzgqMxwQHIedC3
         - ...and GSuite folders
             - Observability > Projects > App Metrics > Maintenance Mode
             - Observability > Observability Data Services > Log Store > Log-store-LTS
