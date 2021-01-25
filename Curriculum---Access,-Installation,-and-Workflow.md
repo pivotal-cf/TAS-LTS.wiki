@@ -38,7 +38,7 @@ o	https://drive.google.com/drive/u/1/folders/1v8jze0GjW8u1_01Z4OjzgqMxwQHIedC3
         - https://www.pivotaltracker.com/n/projects/2468309
         - https://www.pivotaltracker.com/n/projects/2484496
     - Request access to the `appwatch` GCP Project. **Tip:** Someone with owner permissions, such as a more senior member of the team, can get you much quicker access to this than you'd get from a support ticket.
-    - In case of any problems or need of new permissions out of this list, contact John Cornish (jcornish@vmware.com or @jcornish on Slack) to have this list updated.
+    - In case of any problems or need of new permissions out of this list, contact John Cornish or Sargis Boyajyan (jcornish@vmware.com, sboyajyan@vmware.com or @jcornish, @sboyajyan on Slack) to have this list updated.
 - Installation
     - Workspace setup
         - Our tooling and guides assume the following convention: all repositories should be cloned under `~/workspace`, unless otherwise specified
