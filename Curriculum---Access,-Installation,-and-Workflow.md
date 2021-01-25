@@ -35,7 +35,7 @@ o	https://drive.google.com/drive/u/1/folders/1v8jze0GjW8u1_01Z4OjzgqMxwQHIedC3
     - Go to https://vmware.interrupt.ist/login, sign in with slack, select VMWare workspace and push Allow button. Use pcf-metrics team.
         - Interrupt.ist slack bot
     - Go to https://pair.ist/ , login with credentials from LastPass (search pair.ist).
-        - pair.ist
+        - pair.ist UI
     - Reach out to one of the owners to request access to the following Pivotal Tracker projects:
         - https://www.pivotaltracker.com/n/projects/2468309
         - https://www.pivotaltracker.com/n/projects/2484496
