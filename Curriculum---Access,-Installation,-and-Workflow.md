@@ -34,7 +34,7 @@ o	https://drive.google.com/drive/u/1/folders/1v8jze0GjW8u1_01Z4OjzgqMxwQHIedC3
         - VMware Slack workspace
     - Go to https://vmware.interrupt.ist/login, sign in with slack, select VMWare workspace and push Allow button.
         - Interrupt.ist slack bot, pair.ist
-    - REach out to one of the owners to request access to the following Pivotal Tracker projects:
+    - Reach out to one of the owners to request access to the following Pivotal Tracker projects:
         - https://www.pivotaltracker.com/n/projects/2468309
         - https://www.pivotaltracker.com/n/projects/2484496
     - Request access to the `appwatch` GCP Project. **Tip:** Someone with owner permissions, such as a more senior member of the team, can get you much quicker access to this than you'd get from a support ticket.
