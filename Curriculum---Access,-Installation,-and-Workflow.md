@@ -27,6 +27,7 @@ o	https://drive.google.com/drive/u/1/folders/1v8jze0GjW8u1_01Z4OjzgqMxwQHIedC3
         - ...and GSuite folders
             - Observability > Projects > App Metrics > Maintenance Mode
             - Observability > Observability Data Services > Log Store > Log-store-LTS
+    - Go to https://www.lastpass.com/ and create account with VMWare e-mail
         - Official VMware-owned/created LastPass account
         - LastPass access to `Shared-PCF Metrics`
         - VMware Slack workspace
