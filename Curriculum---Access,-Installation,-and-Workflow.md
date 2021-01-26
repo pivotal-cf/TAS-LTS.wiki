@@ -54,7 +54,7 @@ o	https://drive.google.com/drive/u/1/folders/1v8jze0GjW8u1_01Z4OjzgqMxwQHIedC3
         cd denver-bash-it
         ./install.sh healthwatch
         # healthwatch is the closest profile we have to
-        # App Metrics' tooling needs. Try to accept that.
+        # App Metrics' tooling needs.
         ```
 
     - And don't forget to clone the repositories you just requested access to!
