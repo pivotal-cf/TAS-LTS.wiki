@@ -21,6 +21,7 @@
             - `pivotal` org and `All-Pivotal` team
     - TBD:(Check, if the google account by VMWare e-mail should be created) Open HelpNow ticket.
         - Request access to VMware GSuite
+    - Need to ask to add your name to LDAP group for log store Runway access.
     - Open the following links, request access and reach out to Piper. 
         https://drive.google.com/drive/u/1/folders/1dCo7qWysaGg5jyZQymb0eZQIVYVE0uYR
 o	https://drive.google.com/drive/u/1/folders/1v8jze0GjW8u1_01Z4OjzgqMxwQHIedC3
