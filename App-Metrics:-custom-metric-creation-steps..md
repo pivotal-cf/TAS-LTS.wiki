@@ -1,4 +1,4 @@
-0.   cf install-plugin -r CF-Community "metric-registrar"
+```0.   cf install-plugin -r CF-Community "metric-registrar"
 1.   git clone https://github.com/pivotal-cf/metric-registrar-examples.git
 2.   cd metric-registrar-example/java-spring-security
 3.   build jar
@@ -14,6 +14,6 @@
 12.  in the search line you will find your app under the name you pushed instead of "your-app-name-in-appmetrics".
 13.  select that app, in opened page in top right side you will see some link, click on it, you will see the app with buttons.
 
-ToDo: Write deployment steps on remote server.
+ToDo: Write deployment steps on remote server.```
 
 (4th and 11th steps). URLs of those are working now but can/would be changed, see ToDo.
