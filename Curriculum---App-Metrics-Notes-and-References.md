@@ -5,4 +5,4 @@
 - References
     - [GitHub repo](https://github.com/pivotal-cf/catalyst)
     - [App Metrics Maintenance Mode Videos](https://drive.google.com/drive/u/1/folders/1v8jze0GjW8u1_01Z4OjzgqMxwQHIedC3)
-    - [App Metrics custom metric creation steps](https://github.com/pivotal-cf/TAS-LTS/wiki/App-Metrics:-custom-metric-creation-steps.)
+    - [App Metrics custom metric creation steps](https://github.com/pivotal-cf/TAS-LTS/wiki/App-Metrics:-custom-metric-creation-steps)
