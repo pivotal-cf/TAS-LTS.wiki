@@ -1,0 +1,19 @@
+1. git clone https://github.com/pivotal-cf/metric-registrar-examples.git
+2. cd metric-registrar-example/java-spring-security
+3. build jar
+4*. cf login -a https://api.sys.hw-tas210.cf-denver.com/ --skip-ssl-validation
+	email: admin
+	password: c4gsWmjKdjMmkgsQ-whe1Lshs1OXVzuE
+5. select some already existing org and space.
+6. cf push -p "path_to_your_jarfile/your_jarfile_name.jar" your-app-name-in-appmetrics
+7. cf register-metrics-endpoint your-pushed-app-name /simple
+8. cf register-metrics-endpoint your-pushed-app-name /high_latency
+9. cf register-metrics-endpoint your-pushed-app-name custom_metric
+10. cf register-metrics-endpoint your-pushed-app-name /actuator/prometheus
+11*. go to https://metrics.sys.hw-tas210.cf-denver.com/ use same username and pass which u used to log in from terminal
+12. in the search line you will find your app under the name you pushed instead of "your-app-name-in-appmetrics".
+13. select that app, in opened page in top right side you will see some link, click on it, you will see the app with buttons.
+
+ToDo: Write deployment steps on remote server.
+
+*. These URLs are working now but can/would be changed. See ToDo.
