@@ -13,7 +13,9 @@
 11.  go to "your_environment_url" use same username and pass which you used to log in from terminal
 12.  in the search line you will find your app under the name you pushed instead of "your-app-name-in-appmetrics".
 13.  select that app, in opened page in top right side you will see some link, click on it, you will see the app with buttons.
+
 Links:
+
 [Link to environment creation steps](https://github.com/pivotal-cf/TAS-LTS/wiki/Curriculum---OpsMan-and-Tiles)
 
 Notes:
