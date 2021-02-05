@@ -10,7 +10,7 @@
 8.   `cf register-metrics-endpoint your-pushed-app-name /high_latency`
 9.   `cf register-metrics-endpoint your-pushed-app-name custom_metric`
 10.  `cf register-metrics-endpoint your-pushed-app-name /actuator/prometheus`
-11.  go to "your_environment_url" use same username and pass which u used to log in from terminal
+11.  go to "your_environment_url" use same username and pass which you used to log in from terminal
 12.  in the search line you will find your app under the name you pushed instead of "your-app-name-in-appmetrics".
 13.  select that app, in opened page in top right side you will see some link, click on it, you will see the app with buttons.
 
