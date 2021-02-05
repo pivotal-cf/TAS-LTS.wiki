@@ -1,7 +1,7 @@
 1.  git clone https://github.com/pivotal-cf/metric-registrar-examples.git
 2.   cd metric-registrar-example/java-spring-security
 3.   build jar
-4.*  cf login -a https://api.sys.hw-tas210.cf-denver.com/ --skip-ssl-validation
+4.   cf login -a https://api.sys.hw-tas210.cf-denver.com/ --skip-ssl-validation
 	email: admin
 	password: c4gsWmjKdjMmkgsQ-whe1Lshs1OXVzuE
 5.   select some already existing org and space.
