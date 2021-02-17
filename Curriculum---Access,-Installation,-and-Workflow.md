@@ -55,7 +55,9 @@ o	https://drive.google.com/drive/u/1/folders/1v8jze0GjW8u1_01Z4OjzgqMxwQHIedC3
         cd denver-bash-it
         ./install.sh healthwatch
         # healthwatch is the closest profile we have to
-        # App Metrics' tooling needs.
+        # App Metrics' tooling needs. You can also insert any
+        # (valid) arbitrary string or name (e.g. Dog) and it will
+        # do the general installation without a specific profile.
         ```
 
     - And don't forget to clone the repositories you just requested access to!
@@ -81,6 +83,8 @@ o	https://drive.google.com/drive/u/1/folders/1v8jze0GjW8u1_01Z4OjzgqMxwQHIedC3
         - http://letmegooglethat.com/?q=test-driven+development
     - Coding conventions
         - The author of this document is not aware of any specific convention or style that has been followed in the creation of these repositories. However, everyone's life should be easier if you take a little time to study the repositories you'll be making changes to and model your changes after whatever conventions and styles you see
+    - What should I do when I don't know what to do?
+        - Find and send a message to the Slack channel most likely to be able to answer your question. Even if they don't know how to answer it, they'll probably point you to the channel that can (still try your best to target your question accurately, though).
 - Running App Metrics
     - Option 1: Double click `Gradle/:applications:metrics/Tasks/application/run` to run APM in IntelliJ
     - Option 2:
