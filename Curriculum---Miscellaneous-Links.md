@@ -1,0 +1,5 @@
+- [Tile dev guide](https://docs.pivotal.io/tiledev/2-6/property-template-references.html)
+- [OpsMan API ref](https://docs.pivotal.io/platform/2-8/opsman-api/#the-basics)
+- [Tobs LTS Tracker](https://www.pivotaltracker.com/n/projects/2468309)
+- https://ultimateguidetobosh.com/
+- [Bob's talk about CF, BOSH, and Healthwatch](https://vmware.zoom.us/rec/share/AyhV-PDvaUafOGJI6VoEQuQi2T17-s5GavFwF3EwousomEa7I_D77bTH6GitBKQD.dDt82PKHG6v2m_Fv)

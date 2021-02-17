@@ -1,0 +1,10 @@
+- Why would we want to use an acceptance environment instead of trying to install and run all of this locally?
+    - As the products get more complex and interdependent, we rely on convenient features of tiles and BOSH to help manage that complexity. Therefore, it's actually probably easier to wait for an acceptance environment to install your newly built tile with your changes than to try to figure out how to manually connect all of the different running components of all of the tiles to see it run locally.
+- How do we create a new Toolsmiths environment?
+    - See the instructions in [[Curriculum - Ops Manager and Tiles]] for information on how to claim your own Toolsmiths environment.
+- How do I access an environment?
+    - The simplest way to access an environment is to take your new Toolsmiths environment `.json` file and put it under a `claimed` directory in `denver-locks`. That way, you can use `pcf-target` to target that environment, which will save you a lot of time and effort.
+- What if changes get stuck in the pipeline?
+    - The pipeline may be blocked from automatically deploying changes to the acceptance environment if there are already changes pending in the environment. This may happen for a variety of reasons, for example a deploy job failing in the middle, or someone attempting to manually install a tile. To fix this, you'll have to manually sign into the Ops Manager with the password supplied from `pcf-password` and sort it out--likely by correcting errors and applying changes.
+- What if concourse fails to install to an acceptance environment because of something unrelated to a problem in one of our supported products? For example, Credhub failing to write.
+    - This could be because the disk is full, but reach out to whatever channel created the environment (likely someone in `tobs-local-team` or `tobs-k8s-group`). Remember to reach out to the channel as a whole so anyone with the necessary context can participate and track this discussion.
