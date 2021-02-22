@@ -11,6 +11,7 @@
 - Why did we create our own Prometheus-compatible metric store instead of relying on Prometheus itself?
     - In short, to unite the observability component teams around a common system because they had all diverged and found different infrastructure to meet their specific needs. Also, Metric Store was intended to solve the problems of security and scalability, providing mTLS & UAA authentication and Highly Available multi-node deployment.
 - References, teams, and repos
+    - [Pipeline](https://concourse.cf-denver.com/teams/metric-store-log-cache/pipelines/acceptance)
     - [Context doc](https://docs.google.com/document/d/1uRMdK0mXipDQrdSHkE6Ht6XeFMFGseazt0DKVQ_RFCA/edit#heading=h.q5t40asolfxu)
     - https://github.com/orgs/cloudfoundry/teams/cf-metric-store
     - https://github.com/cloudfoundry/metric-store-rampup
