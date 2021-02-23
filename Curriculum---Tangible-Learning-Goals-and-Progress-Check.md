@@ -1,3 +1,5 @@
+- [[Curriculum]] > [[Curriculum - Tangible Learning Goals and Progress Check]]
+- 
 - What should someone have learned from `cf-onboarding` (specifically, `onboarding-lite` track)?
     - CF
         - [ ] Use CF CLI to push, change, monitor apps in a running CF. Get an app running in CF, make it routable, actually visit and interact with it

@@ -1,3 +1,5 @@
+- [[Curriculum]] > [[Curriculum - Quick Reference Guides and Ecosystem]] > [[Curriculum - Acceptance Environments]]
+- 
 - Why would we want to use an acceptance environment instead of trying to install and run all of this locally?
     - As the products get more complex and interdependent, we rely on convenient features of tiles and BOSH to help manage that complexity. Therefore, it's actually probably easier to wait for an acceptance environment to install your newly built tile with your changes than to try to figure out how to manually connect all of the different running components of all of the tiles to see it run locally.
 - How do we create a new Toolsmiths environment?

@@ -1,4 +1,6 @@
-- See the following pages for quick reference guides corresponding to each of the underlying components of TAS. This represents the "Ecosystem" that products like App Metrics "live in"
+- [[Curriculum]] > [[Curriculum - Quick Reference Guides and Ecosystem]]
+- 
+- See the following pages for quick reference guides corresponding to each of the underlying components of TAS. This represents the "ecosystem" that products like App Metrics "live in".
     - [[Curriculum - CF]]
     - [[Curriculum - BOSH]]
     - [[Curriculum - Concourse]]
@@ -6,6 +8,8 @@
     - [[Curriculum - Ops Manager and Tiles]]
     - [[Curriculum - Acceptance Environments]]
     - [[Curriculum - Working With Dependencies]]
-    - [[Curriculum - App Metrics Notes and References]]
     - [[Curriculum - Log Store Notes and References]]
+    - [[Curriculum - App Metrics Notes and References]]
     - [[Curriculum - Metric Store Notes and References]]
+    - [[Curriculum - Certificates and Certificate Rotation]]
+- See below 

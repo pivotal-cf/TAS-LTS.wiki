@@ -1,3 +1,5 @@
+- [[Curriculum]] > [[Curriculum - Quick Reference Guides and Ecosystem]] > [[Curriculum - Ops Manager and Tiles]]
+- 
 - Claiming an OpsMan with Toolsmiths and using its BOSH Director for your BOSH experimentation
     - Get Toolsmiths API token from the `Shared-PCF Metrics/toolsmiths-api-token` shared LastPass folder
     - Use `smith` CLI with that token to list environments and claim one (you should be able to find the necessary command(s) for this using `smith help`)

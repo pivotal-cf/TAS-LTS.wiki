@@ -1,0 +1,5 @@
+- [[Curriculum]] > [[Curriculum - Quick Reference Guides and Ecosystem]] > [[Curriculum - Certificates and Certificate Rotation]]
+- 
+- [What is a CA?](https://www.ssl.com/faqs/what-is-a-certificate-authority/)
+    - > A **certificate authority (CA)**, also sometimes referred to as a **certification authority**, is a company or organization that acts to validate the identities of entities (such as websites, email addresses, companies, or individual persons) and bind them to cryptographic keys through the issuance of electronic documents known as **digital certificates**.
+    - Much of our code, however, takes it one step further and implements [Mutual TLS](https://www.docusign.com/blog/dsdev-mutual-tls-stuff-know), where the server also authenticates the client. Also, we generally either self-sign certificates in place of using an established CA or use [Let's Encrypt](https://letsencrypt.org/) to get a free one.

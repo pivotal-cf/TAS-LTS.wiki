@@ -1,3 +1,5 @@
+- [[Curriculum]] > [[Curriculum - Access, Installation, and Workflow]]
+- 
 - Steps to obtain access
     - Create a GitHub account
     - Enable 2 factor authentication on it

@@ -1,9 +1,11 @@
+- [[Curriculum]] > [[Curriculum - Quick Reference Guides and Ecosystem]] > [[Curriculum - Release Process]]
+- 
 - Steps to complete before finalizing a release
     - Update the docs, especially the ones displayed on http://docs.pivotal.io/
         - Navigate to the docs for the product you're working on
         - Scroll to the bottom of the page
         - Click **Create a pull request or raise an issue on the source for this page in GitHub**
-        - Most of your changes will likely be to the "release notes" file--for example, in App Metrics it's "rn-ki.html.md.erb"
+        - Most of your changes will likely be to the "release notes" file--for example, in App Metrics it's `rn-ki.html.md.erb`
     - Manually test changes on acceptance environment (see [[Curriculum - Acceptance Environments]])
 - How to release
     - Before you push to the `main` branch, try to verify the solution as much as possible, especially by running the local tests but also through logically thinking about the solution in the bigger context of the project

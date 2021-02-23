@@ -1,3 +1,5 @@
+- [[Curriculum]] > [[Curriculum - Quick Reference Guides and Ecosystem]] > [[Curriculum - Log Store Notes and References]]
+- 
 - Brief overview / notes from Log Store context meeting with John McBride, one of the former members of the team
     - Log Store is similar to Prometheus, but for logs
     - It has an InfluxDB backend

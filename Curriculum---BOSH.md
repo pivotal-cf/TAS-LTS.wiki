@@ -1,3 +1,5 @@
+- [[Curriculum]] > [[Curriculum - Quick Reference Guides and Ecosystem]] > [[Curriculum - BOSH]]
+- 
 - Thought process / notes
     - BOSH instructions from CF Onboarding repo seem to be consistently broken
     - You usually won't need to know how to get BOSH running from scratch; you can use Toolsmiths environments for onboarding and rely on the built-in environment creation used in the pipelines of most products. Therefore, what are the critical things to know? This document is aimed at documenting those critical things for quick and easy access
