@@ -19,3 +19,5 @@
         - [ ] Know how to at least make changes to a tile, all the way from bosh release to tile... 
             - You may not need to know this for App Metrics, since it's just an app, but eventually you will need to know this for other TAS products
         - [ ] Understand and be able to explain the difference between PCF / TAS and regular CF
+- See also
+    - [[Curriculum - Context Sharing Guiding Questions]]

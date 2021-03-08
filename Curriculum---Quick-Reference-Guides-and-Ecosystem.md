@@ -12,4 +12,3 @@
     - [[Curriculum - App Metrics Notes and References]]
     - [[Curriculum - Metric Store Notes and References]]
     - [[Curriculum - Certificates and Certificate Rotation]]
-- See below 
