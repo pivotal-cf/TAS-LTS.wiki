@@ -85,6 +85,14 @@ o	https://drive.google.com/drive/u/1/folders/1v8jze0GjW8u1_01Z4OjzgqMxwQHIedC3
         - http://letmegooglethat.com/?q=test-driven+development
     - Coding conventions
         - The author of this document is not aware of any specific convention or style that has been followed in the creation of these repositories. However, everyone's life should be easier if you take a little time to study the repositories you'll be making changes to and model your changes after whatever conventions and styles you see
+    - What else should I know to be able to work on these projects?
+        - Log Store and Metric Store use Golang
+        - App Metrics uses Kotlin and JavaScript
+        - So you'd feel most capable of working across all three with...
+            - [A Tour of Go](https://tour.golang.org/welcome/1)
+            - [A lab on converting Java into Kotlin](https://developer.android.com/courses/pathways/kotlin-for-java)
+                - **Note:** This is technically for Android developers, but the process of translating your Java knowledge into Kotlin knowledge should be helpful.
+            - Existing React and JavaScript knowledge--if you were hired to do front-end work, the React and JavaScript code should be within your comfort zone already. If not, here's the basic [Intro to React](https://reactjs.org/tutorial/tutorial.html)
     - What should I do when I don't know what to do?
         - Find and send a message to the Slack channel most likely to be able to answer your question. Even if they don't know how to answer it, they'll probably point you to the channel that can (still try your best to target your question accurately, though).
 - Running App Metrics
