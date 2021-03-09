@@ -1,9 +1,9 @@
-- [[Curriculum]] > [[Curriculum - Quick Reference Guides and Ecosystem]] > [[Curriculum - BOSH]]
+- [[Curriculum]] > [[Quick Reference Guides and Ecosystem]] > [[BOSH]]
 - 
 - Thought process / notes
     - BOSH instructions from CF Onboarding repo seem to be consistently broken
     - You usually won't need to know how to get BOSH running from scratch; you can use Toolsmiths environments for onboarding and rely on the built-in environment creation used in the pipelines of most products. Therefore, what are the critical things to know? This document is aimed at documenting those critical things for quick and easy access
-- See [[Curriculum - Ops Manager and Tiles]] for instructions on how to use Toolsmiths to claim an environment you can use for your BOSH experimentation
+- See [[Ops Manager and Tiles]] for instructions on how to use Toolsmiths to claim an environment you can use for your BOSH experimentation
 - What is BOSH and why did we use it in the first place?
     - [Why Bosh? Part 1: BOSH Unique Capabilities](https://www.youtube.com/watch?v=PBiX5nRCHPs)
     - [Why Bosh? Part 2: Platforms Running on BOSH](https://www.youtube.com/watch?v=HoY5KgYcx0I)
@@ -13,7 +13,7 @@
     - [BOSH Tutorial Part 4: First Deployment](https://www.youtube.com/watch?v=vr1K4PWnG00&list=PLu8oHHyQbBrTGvoGdF7NuZqKqU_31cKkc&index=4)
     - [BOSH Tutorial Part 5: Exploring Deployments](https://www.youtube.com/watch?v=w7LXlZeDjbs&list=PLu8oHHyQbBrTGvoGdF7NuZqKqU_31cKkc&index=5)
 - What if I want to automate a BOSH deployment?
-    - [[Curriculum - Concourse]]
+    - [[Concourse]]
     - [BOSH Tutorial part 13: Automating BOSH deployments](https://www.youtube.com/watch?v=NcEbgVSLTYg&list=PLu8oHHyQbBrTGvoGdF7NuZqKqU_31cKkc&index=13)
 - What is `bpm`?
     - > BOSH Process Manager

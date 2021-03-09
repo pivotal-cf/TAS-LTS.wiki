@@ -1,4 +1,4 @@
-- [[Curriculum]] > [[Curriculum - Quick Reference Guides and Ecosystem]] > [[Curriculum - CF]]
+- [[Curriculum]] > [[Quick Reference Guides and Ecosystem]] > [[CF]]
 - 
 - Notes / brain dump to get started
     - What is CF?

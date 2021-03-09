@@ -1,4 +1,4 @@
-- [[Curriculum]] > [[Curriculum - Quick Reference Guides and Ecosystem]] > [[Curriculum - Log Store Notes and References]]
+- [[Curriculum]] > [[Quick Reference Guides and Ecosystem]] > [[Log Store Notes and References]]
 - 
 - Brief overview / notes from Log Store context meeting with John McBride, one of the former members of the team
     - Log Store is similar to Prometheus, but for logs
@@ -20,9 +20,7 @@
     - Just push! Between the GitHub actions that take place in the repository and the pipeline on Runway, a release is automatically created after each code push to `develop`
 - How can I scale Log Store?
     - Log Store can be vertically scaled by allocating more resources to each VM, but can only be horizontally scaled at initial install time. This is because of how sharding is implemented within Log Store, which would be disrupted by a change in the number of VMs.
-- Can I move or transfer the data?
-    - Unfortunately, there is currently no supported way to transfer / re-import data. However, to preserve historical data, you can use the `app-metrics` download endpoint to get a zip file containing all the logs before re-installing.
-- What else is used with Log Store?
+- What else uses Log Store?
     - Nothing. Just App Metrics.
 - What is the deal with the `replace` directive in the `go.mod`?
     - Sometimes, rather than rewriting a dependency entirely, we'll take an almost-complete dependency and extend it to fit our particular needs, usually opening a pull request to the original source if we feel the feature is of general benefit to the community. While waiting for the pull request to be accepted, or if we don't believe it should be included back in the original source, we'll use `replace` to "trick" Golang into pulling our code as if it's the original source to be able to use the same library name of the original source in our code.

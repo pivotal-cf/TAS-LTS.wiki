@@ -1,4 +1,4 @@
-- [[Curriculum]] > [[Curriculum - Quick Reference Guides and Ecosystem]] > [[Curriculum - App Metrics Notes and References]]
+- [[Curriculum]] > [[Quick Reference Guides and Ecosystem]] > [[App Metrics Notes and References]]
 - 
 - Notes / tips
     - No need to run the `catalyst` pipeline on your local Concourse installation; the resources in the pipeline would still point to the canonical sources of the resources and could create conflict if both a local installation and the one running on `cf-denver.com` are running concurrently
@@ -13,4 +13,3 @@
     - [Pipeline](https://concourse.cf-denver.com/teams/healthwatch/pipelines/catalyst)
     - [GitHub repo](https://github.com/pivotal-cf/catalyst)
     - [App Metrics Maintenance Mode Videos](https://drive.google.com/drive/u/1/folders/1v8jze0GjW8u1_01Z4OjzgqMxwQHIedC3)
-    - [App Metrics custom metric creation steps](https://github.com/pivotal-cf/TAS-LTS/wiki/App-Metrics:-custom-metric-creation-steps)

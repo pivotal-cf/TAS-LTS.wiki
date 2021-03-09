@@ -1,4 +1,4 @@
-- [[Curriculum]] > [[Curriculum - Quick Reference Guides and Ecosystem]] > [[Curriculum - Metric Store Notes and References]]
+- [[Curriculum]] > [[Quick Reference Guides and Ecosystem]] > [[Metric Store Notes and References]]
 - 
 - This feels familiar... what is Metric Store's API based on?
     - It is built on InfluxDB and Golang, much like Log Store.

@@ -1,4 +1,4 @@
-- [[Curriculum]] > [[Curriculum - Quick Reference Guides and Ecosystem]] > [[Curriculum - Release Process]]
+- [[Curriculum]] > [[Quick Reference Guides and Ecosystem]] > [[Release Process]]
 - 
 - Steps to complete before finalizing a release
     - Update the docs, especially the ones displayed on http://docs.pivotal.io/
@@ -6,7 +6,7 @@
         - Scroll to the bottom of the page
         - Click **Create a pull request or raise an issue on the source for this page in GitHub**
         - Most of your changes will likely be to the "release notes" file--for example, in App Metrics it's `rn-ki.html.md.erb`
-    - Manually test changes on acceptance environment (see [[Curriculum - Acceptance Environments]])
+    - Manually test changes on acceptance environment (see [[Acceptance Environments]])
 - How to release
     - Before you push to the `main` branch, try to verify the solution as much as possible, especially by running the local tests but also through logically thinking about the solution in the bigger context of the project
     - If the pipeline is green all the way through, it should be fairly easy to release the new tile. Simply find where the built tiles are stored (likely a GCP bucket) and upload them to PivNet (if the pipeline doesn't already do it manually)

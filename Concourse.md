@@ -1,8 +1,8 @@
-- [[Curriculum]] > [[Curriculum - Quick Reference Guides and Ecosystem]] > [[Curriculum - Concourse]]
+- [[Curriculum]] > [[Quick Reference Guides and Ecosystem]] > [[Concourse]]
 - 
 - Where will most of the pipelines run and how do I log in to view them?
     - Most TAS products use the shared `cf-denver` Concourse to host their pipelines.
-    - Make sure you've followed the instructions in [[Curriculum - Access, Installation, and Workflow]] to ensure that you have permission to log into https://concourse.cf-denver.com
+    - Make sure you've followed the instructions in [[Access, Installation, and Workflow]] to ensure that you have permission to log into https://concourse.cf-denver.com
 - How will changes I make get applied to the production version of a product like App Metrics?
     - [git-triggered job example](https://concourse-ci.org/git-trigger-example.html)
         - When you push changes to a branch that is watched by Concourse, it will trigger a test / build that will be run through various environments to ensure the viability of the change

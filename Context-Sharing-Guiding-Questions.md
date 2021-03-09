@@ -1,4 +1,4 @@
-- [[Curriculum]] > [[Curriculum - Context Sharing Guiding Questions]]
+- [[Curriculum]] > [[Context Sharing Guiding Questions]]
 - 
 - Description
     - Suggested use of this document: as an existing team member with good context, use this list of questions to stimulate productive and efficient discovery of the workings of the product of choice. Skip the questions which do not pertain to the specific product, because this was written to be general enough to be used on App Metrics, Metric Store, and Log Store.
@@ -13,4 +13,4 @@
     - (App Metrics only) How do we go visit the App Metrics URL and investigate our charts?
     - (App Metrics only) What permissions does App Metrics need from UAA in order to function?
 - See also
-    - [[Curriculum - Tangible Learning Goals and Progress Check]]
+    - [[Tangible Learning Goals and Progress Check]]

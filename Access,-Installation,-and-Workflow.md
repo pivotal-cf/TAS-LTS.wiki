@@ -1,4 +1,4 @@
-- [[Curriculum]] > [[Curriculum - Access, Installation, and Workflow]]
+- [[Curriculum]] > [[Access, Installation, and Workflow]]
 - 
 - Steps to obtain access
     - Create a GitHub account
@@ -15,35 +15,19 @@
                 - https://github.com/pivotal-cf/catalyst
             - Log Store
                 - https://github.com/pivotal/log-store-release
-            - Metric Store
-                - https://github.com/cloudfoundry/metric-store-rampup
-                - https://github.com/orgs/cloudfoundry/teams/cf-metric-store
         - GitHub orgs and corresponding teams
             - `pivotal-cf` org and `denver` team
             - `pivotal` org and `All-Pivotal` team
-    - TBD:(Check, if the google account by VMWare e-mail should be created) Open HelpNow ticket.
         - Request access to VMware GSuite
-    - Need to ask to add your name to LDAP group for log store Runway access.
-    - Open the following links, request access and reach out to Piper. 
-        https://drive.google.com/drive/u/1/folders/1dCo7qWysaGg5jyZQymb0eZQIVYVE0uYR
-o	https://drive.google.com/drive/u/1/folders/1v8jze0GjW8u1_01Z4OjzgqMxwQHIedC3
         - ...and GSuite folders
             - Observability > Projects > App Metrics > Maintenance Mode
             - Observability > Observability Data Services > Log Store > Log-store-LTS
-    - Go to https://www.lastpass.com/ and create account with VMWare e-mail
-    - Open HelpNow ticket
+        - Official VMware-owned/created LastPass account
         - LastPass access to `Shared-PCF Metrics`
-    - TBD(The steps should be described)
         - VMware Slack workspace
-    - Go to https://vmware.interrupt.ist/login, sign in with slack, select VMWare workspace and push Allow button. Use pcf-metrics team.
-        - Interrupt.ist slack bot
-    - Go to https://pair.ist/ , login with credentials from LastPass (search pair.ist).
-        - pair.ist UI
-    - Reach out to one of the owners to request access to the following Pivotal Tracker projects:
-        - https://www.pivotaltracker.com/n/projects/2468309
-        - https://www.pivotaltracker.com/n/projects/2484496
-    - Request access to the `appwatch` GCP Project. **Tip:** Someone with owner permissions, such as a more senior member of the team, can get you much quicker access to this than you'd get from a support ticket.
-    - In case of any problems or need of new permissions out of this list, contact John Cornish or Sargis Boyajyan (jcornish@vmware.com, sboyajyan@vmware.com or @jcornish, @sboyajyan on Slack) to have this list updated.
+        - Interrupt.ist Slack bot, pair.ist
+        - Okta access for Pivotal VPN until Toolsmiths moves onto VMware VPN
+    - If she replies back that any of these requests are outside of her responsibility, contact John Cornish (jcornish@vmware.com or @jcornish on Slack) to have this list updated to not be a nuisance to her
 - Installation
     - Workspace setup
         - Our tooling and guides assume the following convention: all repositories should be cloned under `~/workspace`, unless otherwise specified
@@ -51,29 +35,29 @@ o	https://drive.google.com/drive/u/1/folders/1v8jze0GjW8u1_01Z4OjzgqMxwQHIedC3
         - You may want to follow GitHub's guide on [Connecting to GitHub with SSH](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/connecting-to-github-with-ssh) to make the process of cloning repositories easier
     - For a streamlined install experience...
 
-        ```shell
-        cd ~/workspace
-        git clone git@github.com:pivotal-cf/denver-bash-it.git
-        cd denver-bash-it
-        ./install.sh healthwatch
-        # healthwatch is the closest profile we have to
-        # App Metrics' tooling needs. You can also insert any
-        # (valid) arbitrary string or name (e.g. Dog) and it will
-        # do the general installation without a specific profile.
-        ```
+```shell
+cd ~/workspace
+git clone git@github.com:pivotal-cf/denver-bash-it.git
+cd denver-bash-it
+./install.sh healthwatch
+# healthwatch is the closest profile we have to
+# App Metrics' tooling needs. You can also insert any
+# (valid) arbitrary string or name (e.g. Dog) and it will
+# do the general installation without a specific profile.
+```
 
     - And don't forget to clone the repositories you just requested access to!
 
-        ```shell
-        cd ~/workspace
-        # All support
-        git clone git@github.com:pivotal-cf/denver-locks.git
-        git clone git@github.com:pivotal/smith.git
-        # App Metrics support
-        git clone git@github.com:pivotal-cf/catalyst.git
-        # Log Store support
-        git clone git@github.com:pivotal/log-store-release.git
-        ```
+```shell
+cd ~/workspace
+# All support
+git clone git@github.com:pivotal-cf/denver-locks.git
+git clone git@github.com:pivotal/smith.git
+# App Metrics support
+git clone git@github.com:pivotal-cf/catalyst.git
+# Log Store support
+git clone git@github.com:pivotal/log-store-release.git
+```
 
 - Workflow
     - PivotalTracker
@@ -99,14 +83,14 @@ o	https://drive.google.com/drive/u/1/folders/1v8jze0GjW8u1_01Z4OjzgqMxwQHIedC3
     - Option 1: Double click `Gradle/:applications:metrics/Tasks/application/run` to run APM in IntelliJ
     - Option 2:
 
-        ```shell
-        cd ~/workspace/catalyst
-        # Run tests
-        ./gradlew test
-        # Build it
-        ./gradlew build
-        # Run it for manual testing
-        ./gradlew run
-        ```
+```shell
+cd ~/workspace/catalyst
+# Run tests
+./gradlew test
+# Build it
+./gradlew build
+# Run it for manual testing
+./gradlew run
+```
 
     - Option 3: push code to `main` branch of `catalyst` repo and watch the pipeline

@@ -1,4 +1,4 @@
-- [[Curriculum]] > [[Curriculum - How Do I Handle a Support Request?]]
+- [[Curriculum]] > [[How Do I Handle a Support Request?]]
 - 
 - Troubleshooting Code Issues
     - Steps
