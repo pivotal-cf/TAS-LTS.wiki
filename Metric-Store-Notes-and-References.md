@@ -15,6 +15,7 @@
 - References, teams, and repos
     - [Pipeline](https://concourse.cf-denver.com/teams/metric-store-log-cache/pipelines/acceptance)
     - [Context doc](https://docs.google.com/document/d/1uRMdK0mXipDQrdSHkE6Ht6XeFMFGseazt0DKVQ_RFCA/edit#heading=h.q5t40asolfxu)
+    - [Context-sharing videos](https://drive.google.com/drive/folders/1PZlJf4xBjIjkKIsk-JbB6wjcYEPB9BdC?usp=sharing)
     - https://github.com/orgs/cloudfoundry/teams/cf-metric-store
     - https://github.com/cloudfoundry/metric-store-rampup
     - https://github.com/cloudfoundry/metric-store-release

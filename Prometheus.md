@@ -1,0 +1,5 @@
+- [[Curriculum]] > [[Quick Reference Guides and Ecosystem]] > [[Prometheus]]
+- 
+- Videos
+    - "https://www.youtube.com/watch?v=likpVWB5Lvo"
+    - [Context-sharing videos](https://drive.google.com/drive/folders/1vwo4Uh5PqjDTsuS3OUKuyq3NRIqMTNcK?usp=sharing)

@@ -6,6 +6,11 @@
     - See the instructions in [[Ops Manager and Tiles]] for information on how to claim your own Toolsmiths environment.
 - How do I access an environment?
     - The simplest way to access an environment is to take your new Toolsmiths environment `.json` file and put it under a `claimed` directory in `denver-locks`. That way, you can use `pcf-target` to target that environment, which will save you a lot of time and effort.
+- How do I renew an environment?
+    - Look into how to use the `smith renew` command
+- How long should we keep temporary environments around?
+    - Here's maybe a better question: when should you create a long-lasting environment?
+    - If you find yourself repeatedly creating the same type of environment, with the same installations, doing the same tasks, and it's not appropriate to use an existing acceptance environment like `hw-tas210` for your testing, consider [using bobble](https://github.com/pivotal/bobble) to create an additional environment for just your purposes.
 - What if changes get stuck in the pipeline?
     - The pipeline may be blocked from automatically deploying changes to the acceptance environment if there are already changes pending in the environment. This may happen for a variety of reasons, for example a deploy job failing in the middle, or someone attempting to manually install a tile. To fix this, you'll have to manually sign into the Ops Manager with the password supplied from `pcf-password` and sort it out--likely by correcting errors and applying changes.
 - What if concourse fails to install to an acceptance environment because of something unrelated to a problem in one of our supported products? For example, Credhub failing to write.

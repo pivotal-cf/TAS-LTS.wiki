@@ -3,5 +3,6 @@
 - [Tile dev guide](https://docs.pivotal.io/tiledev/2-6/property-template-references.html)
 - [OpsMan API ref](https://docs.pivotal.io/platform/2-8/opsman-api/#the-basics)
 - [Tobs LTS Tracker](https://www.pivotaltracker.com/n/projects/2468309)
+- [All context-sharing and mindset videos](https://drive.google.com/drive/folders/1zCT1dt78uGRbrtne72FQlbbmypJxAo3o?usp=sharing)
 - https://ultimateguidetobosh.com/
 - [Bob's talk about CF, BOSH, and Healthwatch](https://vmware.zoom.us/rec/share/AyhV-PDvaUafOGJI6VoEQuQi2T17-s5GavFwF3EwousomEa7I_D77bTH6GitBKQD.dDt82PKHG6v2m_Fv)

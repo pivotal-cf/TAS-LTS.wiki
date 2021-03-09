@@ -15,19 +15,35 @@
                 - https://github.com/pivotal-cf/catalyst
             - Log Store
                 - https://github.com/pivotal/log-store-release
+            - Metric Store
+                - https://github.com/cloudfoundry/metric-store-rampup
+                - https://github.com/orgs/cloudfoundry/teams/cf-metric-store
         - GitHub orgs and corresponding teams
             - `pivotal-cf` org and `denver` team
             - `pivotal` org and `All-Pivotal` team
-        - Request access to VMware GSuite
+        - TBD:(Check, if the google account by VMWare e-mail should be created) Open HelpNow ticket.
+            - Request access to VMware GSuite
+        - Need to ask to add your name to LDAP group for log store Runway access.
+        - Open the following links, request access and reach out to Piper.
+            - https://drive.google.com/drive/u/1/folders/1dCo7qWysaGg5jyZQymb0eZQIVYVE0uYR
+            - https://drive.google.com/drive/u/1/folders/1v8jze0GjW8u1_01Z4OjzgqMxwQHIedC3
         - ...and GSuite folders
             - Observability > Projects > App Metrics > Maintenance Mode
             - Observability > Observability Data Services > Log Store > Log-store-LTS
-        - Official VMware-owned/created LastPass account
-        - LastPass access to `Shared-PCF Metrics`
-        - VMware Slack workspace
-        - Interrupt.ist Slack bot, pair.ist
-        - Okta access for Pivotal VPN until Toolsmiths moves onto VMware VPN
-    - If she replies back that any of these requests are outside of her responsibility, contact John Cornish (jcornish@vmware.com or @jcornish on Slack) to have this list updated to not be a nuisance to her
+        - Go to https://www.lastpass.com/ and create account with VMWare e-mail
+        - Open HelpNow ticket
+            - LastPass access to `Shared-PCF Metrics`
+        - TBD(The steps should be described)
+            - VMware Slack workspace
+        - Go to https://vmware.interrupt.ist/login, sign in with slack, select VMWare workspace and push Allow button. Use pcf-metrics team.
+            - Interrupt.ist slack bot
+        - Go to https://pair.ist/ , login with credentials from LastPass (search pair.ist).
+            - pair.ist UI
+        - Reach out to one of the owners to request access to the following Pivotal Tracker projects:
+            - https://www.pivotaltracker.com/n/projects/2468309
+            - https://www.pivotaltracker.com/n/projects/2484496
+        - Request access to the `appwatch` GCP Project. **Tip:** Someone with owner permissions, such as a more senior member of the team, can get you much quicker access to this than you'd get from a support ticket.
+        - In case of any problems or need of new permissions out of this list, contact John Cornish or Sargis Boyajyan (jcornish@vmware.com, sboyajyan@vmware.com or @jcornish, @sboyajyan on Slack) to have this list updated.
 - Installation
     - Workspace setup
         - Our tooling and guides assume the following convention: all repositories should be cloned under `~/workspace`, unless otherwise specified
@@ -68,7 +84,9 @@ git clone git@github.com:pivotal/log-store-release.git
         - Standard practice for the development of all TAS components has (generally) been to create code using Test-Driven Development, where you write a failing test to prove a lack of a specific piece of desired functionality, and __then__ write the actual code to satisfy that test. We think it's pretty neat--please keep this convention.
         - http://letmegooglethat.com/?q=test-driven+development
     - Coding conventions
-        - The author of this document is not aware of any specific convention or style that has been followed in the creation of these repositories. However, everyone's life should be easier if you take a little time to study the repositories you'll be making changes to and model your changes after whatever conventions and styles you see
+        - The author of this document is not aware of any specific convention or style that has been followed in the creation of these repositories. However, everyone's life should be easier if you take a little time to study the repositories you'll be making changes to and model your changes after whatever conventions and styles you see.
+    - Commit message conventions
+        - Typically, every commit should include the Tracker story ID of the story that prompted the code change, so that future people who look at this code can see the reason behind and context for that change.
     - What else should I know to be able to work on these projects?
         - Log Store and Metric Store use Golang
         - App Metrics uses Kotlin and JavaScript
