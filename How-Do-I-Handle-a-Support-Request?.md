@@ -11,6 +11,8 @@
         - Becoming more acquainted with Git and GitHub
             - [Git and GitHub Tutorials for Beginners!](https://www.youtube.com/playlist?list=PLB5jA40tNf3v1wdyYfxQXgdjPgQvP7Xzg)
             - [Git and GitHub Tutorials #5 - Understanding GitHub Issues](https://www.youtube.com/watch?v=TKJ4RdhyB5Y&list=PLB5jA40tNf3v1wdyYfxQXgdjPgQvP7Xzg)
+    - Notes
+        - Sometimes you'll get support issues from TAS that bubble up from log errors that don't affect functionality. If it's extremely common and annoying, it may be worth fixing or asking the responsible component team to fix it or make it possible to disable.
 - Version migration / releasing fixes
     - Our responsibility is simply to push and create working versions based on necessary changes discovered in support requests
     - Customers have representatives that facilitate the discussion between them and us, as well as the install process of getting our updated versions onto their environments. Therefore, support should be as simple as:
@@ -18,3 +20,10 @@
         - Addressing it by making changes to our products or explaining why the problem is actually not a problem (or not __our__ problem)
         - Communicating that fix back to the customer, along with a rough timeline on when they can expect to see it released
         - Providing steps to temporarily fix the issue (if it's critical to the customer) until they can install the next release
+- Where do I find the support questions I'm supposed to answer?
+    - We're primarily doing "Slack-driven" support; Technical Support Engineers communicate between developers and the customers themselves, and as they come upon questions they don't know how to answer--and bugs they don't know how to fix--they communicate with us through our public Slack channels. Here are the channels for each product:
+        - App Metrics and Log Store: [#pivotal-app-metrics](https://vmware.slack.com/archives/CH1RH9KH7)
+        - Metric Store: [#metric-store](https://vmware.slack.com/archives/CJQ5XE33Q)
+    - However, we also use JIRA for the following products:
+        - [App Metrics and Log Store](https://pivotal-io.atlassian.net/browse/APPMETRICS)
+        - [Metric Store](https://pivotal-io.atlassian.net/browse/MS)

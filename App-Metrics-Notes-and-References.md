@@ -3,6 +3,8 @@
 - Notes / tips
     - No need to run the `catalyst` pipeline on your local Concourse installation; the resources in the pipeline would still point to the canonical sources of the resources and could create conflict if both a local installation and the one running on `cf-denver.com` are running concurrently
     - If the tests aren't working in your IntelliJ instance, see if you need to edit your project settings and set the required environment variables for things like `CHROME_BINARY_PATH`
+    - Is this open source or closed source?
+        - Closed source
     - It is common for developers to capture as much of their workflow in scripts as possible, both for the sake of saving time but also as a way to document certain processes. In your journey through `cf-onboarding`, you should have been taught about setting your pipeline--notice that `catalyst` contains a script for performing this action: `ci/scripts/set-pipeline.sh`. Especially relevant are the additional steps that this script performs that you __weren't__ taught in `cf-onboarding`.
 - How do I set environment variables like `DEBUG_LEVEL` on App Metrics
     - Either by using the [Apps Manager UI](https://docs.run.pivotal.io/console/dev-console.html) or by running the `cf set-env` command
@@ -13,7 +15,9 @@
     - [Pipeline](https://concourse.cf-denver.com/teams/healthwatch/pipelines/catalyst)
     - [GitHub repo](https://github.com/pivotal-cf/catalyst)
     - [Context-sharing videos](https://drive.google.com/drive/folders/1JSBa62LAwsEFr8fYv4Wk2DFC4yps324x?usp=sharing)
+    - Support channel: [#pivotal-app-metrics](https://vmware.slack.com/archives/CH1RH9KH7)
     - [App Metrics Maintenance Mode Videos](https://drive.google.com/drive/u/1/folders/1v8jze0GjW8u1_01Z4OjzgqMxwQHIedC3)
     - [App Metrics custom metric creation steps](https://github.com/pivotal-cf/TAS-LTS/wiki/App-Metrics:-custom-metric-creation-steps)
 - See also
     - [[Prometheus]]
+    - [[How Do I Handle a Support Request?]]

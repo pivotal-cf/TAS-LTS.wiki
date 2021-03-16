@@ -24,6 +24,8 @@
     - Unfortunately, there is currently no supported way to transfer / re-import data. However, to preserve historical data, you can use the `app-metrics` download endpoint to get a zip file containing all the logs before re-installing.
 - What else uses Log Store?
     - Nothing. Just App Metrics.
+- Is this open source or closed source?
+    - Open source
 - What is the deal with the `replace` directive in the `go.mod`?
     - Sometimes, rather than rewriting a dependency entirely, we'll take an almost-complete dependency and extend it to fit our particular needs, usually opening a pull request to the original source if we feel the feature is of general benefit to the community. While waiting for the pull request to be accepted, or if we don't believe it should be included back in the original source, we'll use `replace` to "trick" Golang into pulling our code as if it's the original source to be able to use the same library name of the original source in our code.
 - How are logs stored across shards?
@@ -40,3 +42,6 @@
     - [Pipeline](https://runway-ci.eng.vmware.com/teams/tanzu-log-store/pipelines/log-store)
     - [Repository](https://github.com/pivotal/log-store-release)
     - [Context-sharing videos](https://drive.google.com/drive/u/0/folders/1dCo7qWysaGg5jyZQymb0eZQIVYVE0uYR)
+    - Support channel: [#pivotal-app-metrics](https://vmware.slack.com/archives/CH1RH9KH7)
+- See also
+    - [[How Do I Handle a Support Request?]]

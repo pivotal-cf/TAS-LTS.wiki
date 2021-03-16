@@ -6,6 +6,8 @@
     - Egress is a subset of the [Prometheus API](https://prometheus.io/)--might want to get used to these docs, as you'll probably be here a lot.
 - What are the similarities and differences between Log Store and Metric Store?
     - The two share some code, and originally were based on much the same code base. They are still similar on the ingress side, but more different on the egress side (see above).
+- Is this open source or closed source?
+    - Open source
 - Where can I go to learn more about Prometheus / PromQL?
     - [Introduction to Prometheus](https://prometheus.io/docs/introduction/overview/)
 - What are we responsible for supporting?
@@ -16,6 +18,7 @@
     - [Pipeline](https://concourse.cf-denver.com/teams/metric-store-log-cache/pipelines/acceptance)
     - [Context doc](https://docs.google.com/document/d/1uRMdK0mXipDQrdSHkE6Ht6XeFMFGseazt0DKVQ_RFCA/edit#heading=h.q5t40asolfxu)
     - [Context-sharing videos](https://drive.google.com/drive/folders/1PZlJf4xBjIjkKIsk-JbB6wjcYEPB9BdC?usp=sharing)
+    - Support channel: [#metric-store](https://vmware.slack.com/archives/CJQ5XE33Q)
     - https://github.com/orgs/cloudfoundry/teams/cf-metric-store
     - https://github.com/cloudfoundry/metric-store-rampup
     - https://github.com/cloudfoundry/metric-store-release
@@ -24,3 +27,5 @@
     - https://github.com/cloudfoundry/metric-store-ci
         - Note: mostly on cf-denver except for pipelines that required newer features
             - [ ] Figure out what's running where and document it here
+- See also
+    - [[How Do I Handle a Support Request?]]

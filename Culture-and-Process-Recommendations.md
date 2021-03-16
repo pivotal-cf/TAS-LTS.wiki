@@ -1,0 +1,33 @@
+- [[Curriculum]] > [[Culture and Process Recommendations]]
+- 
+- Why should I care?
+    - Most of the code you'll see was created with a fairly consistent and specific process, and knowing that process can help you not only work with our products more efficiently, but also (we believe) make better quality changes.
+- History of our process
+    - [What is the Pivotal Process?](https://medium.com/@ryanjjones10/what-is-the-pivotal-process-417fab075f4f)
+- Test-Driven Development
+    - What is a "happy path" test?
+        - "Happy path" tests can generally be found at the "acceptance" level of testing, where overall functionality and interconnectedness of components is ensured by passing in a limited subset of possible inputs and seeing that components at least appear to be functional ("happy"). These tests are not meant to exhaustively test functionality and edge cases; that's a job for the unit tests.
+- Process meetings and their purposes
+    - [ ] Check all of this with #[[Kira Boyle]] or #[[Rob Hill]] in #[[Rob Hill - one-on-one]]
+        - [ ] [[March 18th, 2021]]
+        - [ ] [[March 19th, 2021]]
+    - Pre-IPM
+        - A meeting between the Tech Lead (formerly anchor) and Product Manager (PM) to create new stories together that are ready for the rest of the engineers to get started on after "pointing" as a team (see IPM). The PM is there to offer his or her perspective on what is a priority, and the Tech Lead is there to offer his or her perspective on what is feasible and actionable within a reasonable amount of time.
+    - IPM
+        - The Iteration Planning Meeting is a meeting for all engineers and the PM of the team to ask questions and plan the next iteration (generally a week) of work, ultimately revolved around "pointing". Pointing is collectively voting on the point value of each story, taking into account complexity and risk of unknown obstacles.
+    - Retro
+        - A "retrospective" meeting for discussing the happy things, sad things, and questions (or "meh" things) that occurred over the last iteration. This may generate action items, though you may want to export those items to wherever you'll actually see and complete them. Here's some [home-rolled retro software](https://postfacto.vmware.com/retros), and here's the [lts-armenia](https://postfacto.vmware.com/retros/lts-armenia) board (created before we decided to rename away from LTS--TODO: consider renaming the board and coming back to fix this link).
+    - Slack debrief
+        - A meeting for regularly catching up on Slack channels, especially the public ones in which you are receiving your support requests and especially when you are receiving a significant number of requests. We have found this to be a reliable way to stay on top of who is waiting on an answer from us and what work we still needs to get done, in case any of it escapes capture in Tracker stories.
+- Advantages
+    - TODO
+- Disadvantages
+    - TODO
+- Scenarios
+    - The following fictional example scenarios were created in an attempt to communicate these principles in a more engaging (and therefore hopefully more memorable) way
+    - [All Alone](https://youtu.be/L4eQnZTy_dk)
+    - [Red, Green, Refactor](https://youtu.be/2Tq_Vq-9lhc)
+    - [Always Check the Edge Cases](https://youtu.be/SqkyGWWxk2g)
+    - [Process Meetings 1 - Standup](https://youtu.be/d3FU-xIpEeo)
+- References
+    - Science of pairing
