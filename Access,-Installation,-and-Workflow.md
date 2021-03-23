@@ -30,6 +30,7 @@
         - ...and GSuite folders
             - Observability > Projects > App Metrics > Maintenance Mode
             - Observability > Observability Data Services > Log Store > Log-store-LTS
+        - ...and access to `CF-Denver` project in GCP
         - Go to https://www.lastpass.com/ and create account with VMWare e-mail
         - Open HelpNow ticket
             - LastPass access to `Shared-PCF Metrics`

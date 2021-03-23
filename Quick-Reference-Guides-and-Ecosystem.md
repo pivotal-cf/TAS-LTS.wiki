@@ -6,6 +6,7 @@
     - [[Concourse]]
     - [[Prometheus]]
     - [[Release Process]]
+    - [[Google Cloud Platform]]
     - [[Ops Manager and Tiles]]
     - [[Acceptance Environments]]
     - [[Working With Dependencies]]

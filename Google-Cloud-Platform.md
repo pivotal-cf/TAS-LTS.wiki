@@ -1,0 +1,4 @@
+- [[Curriculum]] > [[Quick Reference Guides and Ecosystem]] > [[Google Cloud Platform]]
+- 
+- What do we use Google Cloud Platform for?
+    - Our primary usage of GCP is for VM hosting for all of the individual VMs that comprise our test environments (at least in the case of `CF-Denver`). However, we also use the Google Cloud Storage "buckets" for most, if not all, of our product builds used in pipelines for testing and ultimately released to the customers.

@@ -7,6 +7,9 @@
         - Click **Create a pull request or raise an issue on the source for this page in GitHub**
         - Most of your changes will likely be to the "release notes" file--for example, in App Metrics it's `rn-ki.html.md.erb`
     - Manually test changes on acceptance environment (see [[Acceptance Environments]])
+- When to release
+    - ""Update when you can, not when you have to""
+        - "Especially considering the long process that sometimes accompanies releasing, due to things like OSM, it may be wise to update packages (especially JavaScript dependencies) well before you begin finalizing the release process."
 - How to release
     - Before you push to the `main` branch, try to verify the solution as much as possible, especially by running the local tests but also through logically thinking about the solution in the bigger context of the project
     - If the pipeline is green all the way through, it should be fairly easy to release the new tile. Simply find where the built tiles are stored (likely a GCP bucket) and upload them to PivNet (if the pipeline doesn't already do it manually)

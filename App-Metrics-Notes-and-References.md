@@ -1,7 +1,6 @@
 - [[Curriculum]] > [[Quick Reference Guides and Ecosystem]] > [[App Metrics Notes and References]]
 - 
 - Notes / tips
-    - No need to run the `catalyst` pipeline on your local Concourse installation; the resources in the pipeline would still point to the canonical sources of the resources and could create conflict if both a local installation and the one running on `cf-denver.com` are running concurrently
     - If the tests aren't working in your IntelliJ instance, see if you need to edit your project settings and set the required environment variables for things like `CHROME_BINARY_PATH`
     - Is this open source or closed source?
         - Closed source
@@ -18,6 +17,7 @@
     - Support channel: [#pivotal-app-metrics](https://vmware.slack.com/archives/CH1RH9KH7)
     - [App Metrics Maintenance Mode Videos](https://drive.google.com/drive/u/1/folders/1v8jze0GjW8u1_01Z4OjzgqMxwQHIedC3)
     - [App Metrics custom metric creation steps](https://github.com/pivotal-cf/TAS-LTS/wiki/App-Metrics:-custom-metric-creation-steps)
+    - [Monitoring and Troubleshooting Apps with App Metrics](https://docs.pivotal.io/app-metrics/2-0/using.html#overview)
 - See also
     - [[Prometheus]]
     - [[How Do I Handle a Support Request?]]

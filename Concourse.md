@@ -3,6 +3,8 @@
 - Where will most of the pipelines run and how do I log in to view them?
     - Most TAS products use the shared `cf-denver` Concourse to host their pipelines.
     - Make sure you've followed the instructions in [[Access, Installation, and Workflow]] to ensure that you have permission to log into https://concourse.cf-denver.com
+- Can I run a concourse pipeline locally?
+    - You can, but you probably shouldn't. The resources in the pipeline could still point to the canonical sources of the resources and could create conflict if both a local installation and the one running on `cf-denver.com` are running concurrently.
 - How will changes I make get applied to the production version of a product like App Metrics?
     - [git-triggered job example](https://concourse-ci.org/git-trigger-example.html)
         - When you push changes to a branch that is watched by Concourse, it will trigger a test / build that will be run through various environments to ensure the viability of the change
@@ -11,6 +13,8 @@
     - [Introduction to Concourse](https://concoursetutorial.com/#getting-started)
 - How should I interact with the Concourse UI / what jobs should I run manually?
     - Most starting points for pipelines will trigger automatically based on pushing code to the `main` branch of the product. However, watch for dotted vs. solid lines; dotted lines denote that a job will not automatically be triggered by a change in a resource. This is common with jobs like a final PivNet release step, where we really only want to run it when we have decided, as humans, that it is an appropriate time for a release.
+- What if a job fails and I want to learn more?
+    - Look into `fly hijack` to hijack failed jobs and investigate environment at the time of failure.
 - How do you set a pipeline?
     - Most repositories will have a `set-pipeline.sh` or `set_pipeline.sh` script under `ci` (assuming `ci` is part of the release repo, otherwise check if there's a dedicated `<product>-ci` repo or something like that).
     - For example, let's look at [log-store-release/ci/scripts/set-pipeline.sh](https://github.com/pivotal/log-store-release/blob/develop/ci/scripts/set-pipeline.sh). It does a bunch of stuff, so don't necessarily feel like you have to understand it all right now, but ultimately it checks LastPass to ensure that the configuration scripts for the `creede` environment can use the `lpass` command to fetch credentials required to log into Concourse and set the pipeline.

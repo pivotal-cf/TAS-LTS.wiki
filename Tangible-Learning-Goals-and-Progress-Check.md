@@ -13,7 +13,7 @@
         - [ ] Take an existing concourse like the one we use for AppMetrics, access the pipeline, know how to make changes to the pipeline, kick off jobs both manually and with pushes to repos
         - [ ] Know how to hijack a broken job to investigate it and fix it
         - [ ] Know how to use concourse to create new releases of a product
-        - [ ] Know how to run new code through App Metrics (`catalyst`) pipeline instead running locally
+        - [ ] Know how to run new code through App Metrics (`catalyst`) pipeline instead of running locally
     - OpsManager
         - [ ] Take a working OpsMan test env, configure / deploy a tile, see changes made to tile in test env as verification that a fix they perform worked
         - [ ] Know how to at least make changes to a tile, all the way from bosh release to tile... 
