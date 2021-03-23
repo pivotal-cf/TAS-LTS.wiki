@@ -5,6 +5,8 @@
     - Is this open source or closed source?
         - Closed source
     - It is common for developers to capture as much of their workflow in scripts as possible, both for the sake of saving time but also as a way to document certain processes. In your journey through `cf-onboarding`, you should have been taught about setting your pipeline--notice that `catalyst` contains a script for performing this action: `ci/scripts/set-pipeline.sh`. Especially relevant are the additional steps that this script performs that you __weren't__ taught in `cf-onboarding`.
+    - App Metrics is similar to Prometheus' Alertmanager, especially in how it relates to Metric Store
+        - "Conversation about Metric Store with #[[Mark Gangl]]"
 - How do I set environment variables like `DEBUG_LEVEL` on App Metrics
     - Either by using the [Apps Manager UI](https://docs.run.pivotal.io/console/dev-console.html) or by running the `cf set-env` command
 - How do we interact with the database?
