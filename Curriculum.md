@@ -2,6 +2,7 @@
 - [[Getting Started Guide]]
 - 
 - [[North Star]]
+- [[Learning Paths]]
 - [[Miscellaneous Links]]
 - [[Context Sharing Guiding Questions]]
 - [[How Do I Handle a Support Request?]]

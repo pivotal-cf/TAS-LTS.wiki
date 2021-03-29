@@ -78,9 +78,10 @@ git clone git@github.com:pivotal/log-store-release.git
 
 - Workflow
     - PivotalTracker
-        - PivotalTracker is the tool created by Pivotal (duh) for tracking work done towards "stories" (units of work, feature requests, bugs, etc.). This should feel fairly familiar if you've worked with other Kanban boards or ticketing systems. Just in case, though, here's some supplemental information about PivotalTracker
+        - PivotalTracker is the tool created by Pivotal for tracking work done towards "stories" (units of work, feature requests, bugs, etc.). This should feel fairly familiar if you've worked with other Kanban boards or ticketing systems. Just in case, though, here's some supplemental information about PivotalTracker
         - [PivotalTracker YouTube channel](https://www.youtube.com/user/PivotalTracker/videos)
         - [Tracker Story Workflow](https://www.youtube.com/watch?v=k1RgwNK8EOQ) to learn more about story state
+        - As your introduction to Tracker and the products you'll be working with, you may want to go through the `onboarding-lite` track of the [pivotal/cf-onboarding](https://github.com/pivotal/cf-onboarding) repo. If your facilitator hasn't already helped you with this, simply clone the repo, and run the `./build` script with the argument `local`, and import the resulting `onboarding-tracker.csv` into your PivotalTracker board.
     - Test-Driven Development (TDD)
         - Standard practice for the development of all TAS components has (generally) been to create code using Test-Driven Development, where you write a failing test to prove a lack of a specific piece of desired functionality, and __then__ write the actual code to satisfy that test. We think it's pretty neat--please keep this convention.
         - http://letmegooglethat.com/?q=test-driven+development
