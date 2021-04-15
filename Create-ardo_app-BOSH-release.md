@@ -1,4 +1,4 @@
-[Create Release BOSH ardo_app](https://bosh.io/docs/create-release/)
+[Create Release](https://bosh.io/docs/create-release/)
 
 - Instructions for run
     - To create the release directory, navigate into the workspace where you want t* he release to be, and run the command
