@@ -320,7 +320,7 @@
       It is because there is no firewall rule attached to the vms. You can attach a firewall rule to the vms, or just bosh ssh into the vms and run `curl localhost:<port>`
 
         - For testing our application you need ssh one of the jobs vm
-            - Run command for getting `bosh -d bosh-tutorial-deployment vms` vms info, get the web_ui/<vm_id> from output
+            - Run command `bosh -d bosh-tutorial-deployment vms` for getting vms info, get the web_ui/<vm_id> from output
               <pre><code>bosh -d bosh-tutorial-deployment ssh web_ui/vm-id</code></pre>
             - Do culr requests for checking
               <pre><code>culr localhost:8080
