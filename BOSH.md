@@ -23,3 +23,7 @@
     - [Full BOSH Tutorial](https://www.youtube.com/playlist?list=PLu8oHHyQbBrTGvoGdF7NuZqKqU_31cKkc)
     - "[Bob's talk about CF, BOSH, and Healthwatch](https://vmware.zoom.us/rec/share/AyhV-PDvaUafOGJI6VoEQuQi2T17-s5GavFwF3EwousomEa7I_D77bTH6GitBKQD.dDt82PKHG6v2m_Fv)"
     - https://bosh.io/docs/bosh-components/
+
+
+- Create BOSH release
+  - See [[Create ardo_app BOSH release]]
