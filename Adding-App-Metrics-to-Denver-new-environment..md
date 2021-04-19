@@ -30,6 +30,7 @@
 	- 2.4 Change in file '_catalyst/platform-support/scripts/create-uaa-client.sh_' on line 10 the lastpass path to your newly cloned '_cf-login-pas28_' name.
 
 (run set-pipeline.sh script)
+
 3. Cd to '_catalyst/ci/scripts/_'.
 	- 3.1 run '_./set-pipeline.sh_'.
 
