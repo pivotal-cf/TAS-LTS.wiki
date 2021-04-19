@@ -1,4 +1,5 @@
 **Lastpass credentials generation**
+
 0. Login to lastpass
 	- 0.1 Find '_ops-manager_' in folder '_Shared-PCF Metrics\Acceptance_'.
 	- 0.2 Clone that folder.
