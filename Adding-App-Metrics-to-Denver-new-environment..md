@@ -1,5 +1,5 @@
 **Lastpass credentials generation**
-- 0. Login to lastpass
+0. Login to lastpass
 	- 0.1 Find '_ops-manager_' in folder '_Shared-PCF Metrics\Acceptance_'.
 	- 0.2 Clone that folder.
 	- 0.3 Change url to your environment url, save.
@@ -19,18 +19,18 @@
 
 
 (Shell scripts changes)
-- 1. In terminal use this command '_fly --target hw-denver login --concourse-url https://concourse.cf-denver.com --team-name healthwatch_'
+1. In terminal use this command '_fly --target hw-denver login --concourse-url https://concourse.cf-denver.com --team-name healthwatch_'
 	- 1.1 if you have problem with fly versions 6.7->5.8, you need to download fly previous version from https://github.com/concourse/concourse/releases/tag/v5.8.0
 	- 1.2 unzip file, write in terminal '_which fly_' -> this will output path to fly(usually its '/usr/local/bin/'), after it "_mv 'flyfile'_" to that path.
 	- 1.3 Repeat step 1
-- 2. Checkout to '_main_' branch
+2. Checkout to '_main_' branch
 	- 2.1 Change in file '_catalyst/ci/scripts/set-pipeline.sh_' every line with path of your previous environment to your new environment path (usually they are on lines 27,28,34,35,36,38)
 	- 2.2 Change in file '_catalyst/ci/tasks/install-tile-on-acceptance.yml_', in section '_network-properties->network->name: hw-new_created_environment_name-pas-subnet_' (usually on line 43).
 	- 2.3 Same for '_catalyst/applications/metric/build.gradle.kts_' '_sysDoman=sys.hw-your_new_environment_name.cf-denver.com_' (usually on line 77).
 	- 2.4 Change in file '_catalyst/platform-support/scripts/create-uaa-client.sh_' on line 10 the lastpass path to your newly cloned '_cf-login-pas28_' name.
 
 (run set-pipeline.sh script)
-- 3. Cd to '_catalyst/ci/scripts/_'.
+3. Cd to '_catalyst/ci/scripts/_'.
 	- 3.1 run '_./set-pipeline.sh_'.
 
 4. Add to '_Ops manager_' '_App Metrics_' and '_Metrics store_'.
