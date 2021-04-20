@@ -56,7 +56,7 @@
 
               esac
               </pre></code>
-            - The monit file for the web_ui job looks like this(vim jobs/web_ui/monit):
+            - The monit file for the web_ui job looks like this(`vim jobs/web_ui/monit`):
 
                 <pre><code>
                 ---	
@@ -70,7 +70,7 @@
                   port:
                   description: Port that web_ui app listens on
                   default: 80 </pre></code>
-            - The templates block of the updated spec files for the example jobs look like this:(vim /jobs/web_ui/spec):
+            - The templates block of the updated spec files for the example jobs look like this:(`vim jobs/web_ui/spec`):
                 <pre><code>  ---	
                 name: web_ui
                 templates:
