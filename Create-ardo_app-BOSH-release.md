@@ -1,6 +1,6 @@
 [Create Release](https://bosh.io/docs/create-release/)
 - Notes
-  - For .yml packaging and spec files pay attention to for tabs to be correct.
+  - For .yml packaging and spec files pay attention in tabs for to be correct.
 - Instructions for run
     - To create the release directory, navigate into the workspace where you want t* he release to be, and run the command
        <pre><code>bosh init-release --dir bosh-tutorial-deployment --git</code></pre>
