@@ -1,6 +1,5 @@
-[Create Release](https://bosh.io/docs/create-release/)
-- Notes
-    - For .yml and spec files pay attention in tabs for to be correct.
+[Create Release BOSH ardo_app](https://bosh.io/docs/create-release/)
+
 - Instructions for run
     - To create the release directory, navigate into the workspace where you want t* he release to be, and run the command
        <pre><code>bosh init-release --dir bosh-tutorial-deployment --git</code></pre>
@@ -12,7 +11,6 @@
       For each job, create a job skeleton:
       bosh generate-job <job_name>
       In our example <job_name> is a web_ui  use command bosh generate-job web_ui.
-         <pre><code>bosh generate-job web_ui</pre></code>
 
         - Create control scripts
           Every job needs a way to start and stop. You provide that by writing a control script and updating the monit file.
@@ -20,7 +18,7 @@
           Includes a start command and a stop command.
           Is an ERB template stored in the templates directory for the relevant job.
 
-            - The control script for the web_ui job looks like this(`vim jobs/web_ui/templates/ctl.erb`):
+            - The control script for the web_ui job looks like this(vim jobs/web_ui/templates/ctl.erb):
                <pre><code>#!/bin/bash
 
               RUN_DIR=/var/vcap/sys/run/web_ui
@@ -57,26 +55,32 @@
 
               esac
               </pre></code>
-            - The monit file for the web_ui job looks like this(`vim jobs/web_ui/monit`):
+            - The monit file for the web_ui job looks like this(vim jobs/web_ui/monit):
 
                 <pre><code>
-                check process web_ui
-                  with pidfile /var/vcap/sys/run/web_ui/pid
-                  start program "/var/vcap/jobs/web_ui/bin/ctl start"
-                  stop program "/var/vcap/jobs/web_ui/bin/ctl stop"
-                  group vcap </pre></code>
-            - The templates block of the updated spec files for the example jobs look like this:(`vim jobs/web_ui/spec`):
-                <pre><code>  ---	
+                ---	
                 name: web_ui
                 templates:
-                    ctl.erb: bin/ctl
+                ctl.erb: bin/ctl
                 packages:
                 - ardo_app
                 - ruby_1.9.3
-                properties:
-                port:
-                description: Port that web_ui app listens on
-                default: 80 </pre></code>
+                  properties:
+                  port:
+                  description: Port that web_ui app listens on
+                  default: 80 </pre></code>
+            - The templates block of the updated spec files for the example jobs look like this:(vim /jobs/web_ui/spec):
+                <pre><code>  ---	
+                name: web_ui
+                templates:
+                ctl.erb: bin/ctl
+                packages:
+                - ardo_app
+                - ruby_1.9.3
+                  properties:
+                  port:
+                  description: Port that web_ui app listens on
+                  default: 80 </pre></code>
 
     - Step 2: Create Package Skeletons
         - Packages give BOSH the information needed to prepare the binaries and dependencies for your jobs.
@@ -132,7 +136,7 @@
                   files:
                   - ruby_1.9.3/ruby-1.9.3-p484.tar.gz # http://cache.ruby-lang.org/pub/ruby/1.9/ruby-1.9.3-p484.tar.gz
                   - ruby_1.9.3/rubygems-1.8.24.tgz    # http://production.cf.rubygems.org/rubygems/rubygems-1.8.24.tgz
-                  - ruby_1.9.3/bundler-1.2.1.gem # https://rubygems.org/downloads/bundler-1.2.1.gem</code>
+                  - ruby_1.9.3/bundler-1.2.1.gem</code>
                 </pre>  
             - Example ardo_app package spec(`vim packages/ardo_app/spec`)
                 <pre>
@@ -273,17 +277,17 @@
           │       ├── packaging
           │       └── spec
           └── src
-              └── ardo_app
-              ├── Gemfile
-              ├── Gemfile.lock
-              ├── app.rb
-              ├── config.ru
-              └── vendor
-              └── cache
-              ├── rack-1.5.1.gem
-              ├── rack-protection-1.3.2.gem
-              ├── sinatra-1.3.4.gem
-              └── tilt-1.3.3.gem
+          └── ardo_app
+          ├── Gemfile
+          ├── Gemfile.lock
+          ├── app.rb
+          ├── config.ru
+          └── vendor
+          └── cache
+          ├── rack-1.5.1.gem
+          ├── rack-protection-1.3.2.gem
+          ├── sinatra-1.3.4.gem
+          └── tilt-1.3.3.gem
           </code></pre>
 
     - Step 5: Deploying BOSH with create-env
@@ -301,25 +305,27 @@
         - In our example we look to deploy with smith.
         - You need to generate [smith](https://github.com/pivotal-cf/TAS-LTS/wiki/Ops-Manager-and-Tiles) env. Go here and generate env.
         - As you alrady have a smith envariment get envariment credentials
-          <pre><code>TOOLSMITHS_API_TOKEN=0c60a5d3-e1ee-496d-81d9-3f17470444f8 smith bosh -e smith_env_name</code></pre>  
+          <pre><code>TOOLSMITHS_API_TOKEN=0c60a5d3-e1ee-496d-81d9-3f17470444f8 smith bosh -e <smith_env_name></code></pre>  
         - Past all exports in your terminal
         - Know we need to update our `manifest.yml` file.
-            - You need change stemcells version, 
-              - Run command `bosh stemcells` get version from output and update stemcells->version line
-            - remove the job `bg_worker` or generate new job with that name
-            - replace with the name of azs defined in cloud-config (to view existing azs, do `bosh int <(bosh cloud-config) --path=/azs`)
-            - replace with the name of vm_types defined in cloud-config (to view available vm_types, do `bosh int <(bosh cloud-config) --path=/vm_types`)
-            - replace with the name of networks defined in cloud-config (to view available networks, do `bosh int <(bosh cloud-config) --path=/networks`)
+            - Replace with the name of azs defined in cloud-config (to view existing azs, do `bosh int <(bosh cloud-config) --path=/azs`)
+              - After change will look like `azs: [us-central1-f]`(choose one off azs names)
+            - Replace with the name of vm_types defined in cloud-config (to view available vm_types, do `bosh int <(bosh cloud-config) --path=/vm_types`)
+              - After change will look like `vm_type: small` (choose vm type, which in our manifest.yml is by default small, here don't needed to change)
+            - Replace with the name of networks defined in cloud-config (to view available networks, do `bosh int <(bosh cloud-config) --path=/networks`)
+              - After change will look like
+                <code><pre>networks:
+  \- name: _YOURENVNAME_-pas-subnet</pre></code> 
         - Know we can already upload the release.
           <pre><code>bosh upload-release</code></pre>
         - Assuming you are in the release directory, no path is needed with the above command.
             - Deploy
-              <pre><code>bosh -d bosh-tutorial-deployment deploy ./manifest.yml</code></pre>
+            <pre><code>bosh -d bosh-tutorial-deployment deploy <path-to-manifest.yml></code></pre>
       > Once deployment finishes successfully, most likely you will not be able to access the ruby app you just deployed through the browser.
       It is because there is no firewall rule attached to the vms. You can attach a firewall rule to the vms, or just bosh ssh into the vms and run `curl localhost:<port>`
 
         - For testing our application you need ssh one of the jobs vm
-            - Run command `bosh -d bosh-tutorial-deployment vms` for getting vms info, get the web_ui/<vm_id> from output
+            - Run command for getting `bosh -d bosh-tutorial-deployment vms` vms info, get the web_ui/<vm_id> from output
               <pre><code>bosh -d bosh-tutorial-deployment ssh web_ui/vm-id</code></pre>
             - Do culr requests for checking
               <pre><code>culr localhost:8080
