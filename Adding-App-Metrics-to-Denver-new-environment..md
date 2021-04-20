@@ -32,8 +32,7 @@
 
 (run set-pipeline.sh script)
 
-3. Cd to '_catalyst/ci/scripts/_'.
-	- 3.1 run '_./set-pipeline.sh_'.
+3. Cd to '_catalyst/ci/scripts/_' and run '_./set-pipeline.sh_'.
 
 4. If you don't have '_cf-uaac_' run in the terminal '_gem install cf-uaac_'.
 	- 4.1 cd your terminal to '_catalyst/platform-support/scripts_' and run './create-uaa-client.sh'
