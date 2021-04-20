@@ -35,11 +35,14 @@
 3. Cd to '_catalyst/ci/scripts/_'.
 	- 3.1 run '_./set-pipeline.sh_'.
 
-4. Add to '_Ops manager_' '_App Metrics_' and '_Metrics store_'.
+4. If you don't have '_cf-uaac_' run in the terminal '_gem install cf-uaac_'.
+	- 4.1 cd your terminal to '_catalyst/platform-support/scripts_' and run './create-uaa-client.sh'
 
-5. Configure them
+5. Add to '_Ops manager_' '_App Metrics_' and '_Metrics store_'.
 
-6. Add to git your changes done on step 2, commit and push them.
+6. Configure them
 
-7. As result on Concource/healthwatch/catalyst (https://concourse.cf-denver.com/teams/healthwatch/pipelines/catalyst) 'build-product' and all in right side of 'build-product' will be runned.
+7. Add to git your changes done on step 2, commit and push them.
+
+8. As result on Concource/healthwatch/catalyst (https://concourse.cf-denver.com/teams/healthwatch/pipelines/catalyst) 'build-product' and all in right side of 'build-product' will be runned.
 
