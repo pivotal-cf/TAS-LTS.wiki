@@ -1,6 +1,6 @@
 [Create Release](https://bosh.io/docs/create-release/)
 - Notes
-  - For .yml and spec files pay attention in tabs for to be correct.
+    - For .yml and spec files pay attention in tabs for to be correct.
 - Instructions for run
     - To create the release directory, navigate into the workspace where you want t* he release to be, and run the command
        <pre><code>bosh init-release --dir bosh-tutorial-deployment --git</code></pre>
@@ -304,6 +304,9 @@
           <pre><code>TOOLSMITHS_API_TOKEN=0c60a5d3-e1ee-496d-81d9-3f17470444f8 smith bosh -e smith_env_name</code></pre>  
         - Past all exports in your terminal
         - Know we need to update our `manifest.yml` file.
+            - You need change stemcells version, 
+              - Run command `bosh stemcells` get correct version from output and update stemcells->version line
+            - remove the job `bg_worker` or generate new job with that name
             - replace with the name of azs defined in cloud-config (to view existing azs, do `bosh int <(bosh cloud-config) --path=/azs`)
             - replace with the name of vm_types defined in cloud-config (to view available vm_types, do `bosh int <(bosh cloud-config) --path=/vm_types`)
             - replace with the name of networks defined in cloud-config (to view available networks, do `bosh int <(bosh cloud-config) --path=/networks`)
