@@ -68,14 +68,14 @@
                 <pre><code>  ---	
                 name: web_ui
                 templates:
-                ctl.erb: bin/ctl
+                    ctl.erb: bin/ctl
                 packages:
                 - ardo_app
                 - ruby_1.9.3
-                  properties:
-                  port:
-                  description: Port that web_ui app listens on
-                  default: 80 </pre></code>
+                properties:
+                port:
+                description: Port that web_ui app listens on
+                default: 80 </pre></code>
 
     - Step 2: Create Package Skeletons
         - Packages give BOSH the information needed to prepare the binaries and dependencies for your jobs.
