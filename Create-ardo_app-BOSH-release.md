@@ -323,7 +323,7 @@
           <pre><code>bosh upload-release</code></pre>
         - Assuming you are in the release directory, no path is needed with the above command.
             - Deploy
-            <pre><code>bosh -d bosh-tutorial-deployment deploy <path-to-manifest.yml></code></pre>
+            <pre><code>bosh -d bosh-tutorial-deployment deploy ./manifest.yml</code></pre>
       > Once deployment finishes successfully, most likely you will not be able to access the ruby app you just deployed through the browser.
       It is because there is no firewall rule attached to the vms. You can attach a firewall rule to the vms, or just bosh ssh into the vms and run `curl localhost:<port>`
 
