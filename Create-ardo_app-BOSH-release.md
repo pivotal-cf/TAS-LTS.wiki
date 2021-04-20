@@ -10,7 +10,8 @@
     - Step 1: Create Job Skeletons
       For each job, create a job skeleton:
       bosh generate-job <job_name>
-      In our example <job_name> is a web_ui  use command bosh generate-job web_ui.
+      In our example <job_name> is a web_ui  use command bosh generate-job web_ui. 
+         <pre><code>bosh generate-job web_ui</pre></code>
 
         - Create control scripts
           Every job needs a way to start and stop. You provide that by writing a control script and updating the monit file.
