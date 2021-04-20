@@ -308,14 +308,17 @@
           <pre><code>TOOLSMITHS_API_TOKEN=0c60a5d3-e1ee-496d-81d9-3f17470444f8 smith bosh -e <smith_env_name></code></pre>  
         - Past all exports in your terminal
         - Know we need to update our `manifest.yml` file.
+            - Replace stemcells version,
+                - Run command `bosh stemcells` get correct version from output and update stemcells->version line
             - Replace with the name of azs defined in cloud-config (to view existing azs, do `bosh int <(bosh cloud-config) --path=/azs`)
               - After change will look like `azs: [us-central1-f]`(choose one off azs names)
             - Replace with the name of vm_types defined in cloud-config (to view available vm_types, do `bosh int <(bosh cloud-config) --path=/vm_types`)
               - After change will look like `vm_type: small` (choose vm type, which in our manifest.yml is by default small, here don't needed to change)
-            - Replace with the name of networks defined in cloud-config (to view available networks, do `bosh int <(bosh cloud-config) --path=/networks`)
+            - Replace with the name 
+              of networks defined in cloud-config (to view available networks, do `bosh int <(bosh cloud-config) --path=/networks`)
               - After change will look like
                 <code><pre>networks:
-  \- name: _YOURENVNAME_-pas-subnet</pre></code> 
+  \- name: <your-env-name>-pas-subnet</pre></code> 
         - Know we can already upload the release.
           <pre><code>bosh upload-release</code></pre>
         - Assuming you are in the release directory, no path is needed with the above command.
