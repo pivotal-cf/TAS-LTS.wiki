@@ -305,7 +305,7 @@
         - In our example we look to deploy with smith.
         - You need to generate [smith](https://github.com/pivotal-cf/TAS-LTS/wiki/Ops-Manager-and-Tiles) env. Go here and generate env.
         - As you alrady have a smith envariment get envariment credentials
-          <pre><code>TOOLSMITHS_API_TOKEN=0c60a5d3-e1ee-496d-81d9-3f17470444f8 smith bosh -e <smith_env_name></code></pre>  
+          <pre><code>TOOLSMITHS_API_TOKEN=0c60a5d3-e1ee-496d-81d9-3f17470444f8 smith bosh -e _SMITHENVNAME_></code></pre>  
         - Past all exports in your terminal
         - Know we need to update our `manifest.yml` file.
             - Replace stemcells version,
