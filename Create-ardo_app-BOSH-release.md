@@ -309,7 +309,7 @@
         - Past all exports in your terminal
         - Know we need to update our `manifest.yml` file.
             - Replace stemcells version,
-                - Run command `bosh stemcells` get correct version from output and update stemcells->version line
+                - Run command `bosh -d bosh-tutorial-deployment stemcells` get correct version from output and update stemcells->version line
             - Replace with the name of azs defined in cloud-config (to view existing azs, do `bosh int <(bosh cloud-config) --path=/azs`)
                 - After change will look like `azs: [us-central1-f]`(choose one off azs names)
             - Replace with the name of vm_types defined in cloud-config (to view available vm_types, do `bosh int <(bosh cloud-config) --path=/vm_types`)
