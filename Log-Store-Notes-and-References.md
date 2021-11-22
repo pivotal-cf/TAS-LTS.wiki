@@ -45,3 +45,4 @@
     - Support channel: [#pivotal-app-metrics](https://vmware.slack.com/archives/CH1RH9KH7)
 - See also
     - [[How Do I Handle a Support Request?]]
+    - [How Do I regenerate expired CredHub certificates in the Log Store's creede environment?](https://github.com/pivotal-cf/TAS-LTS/wiki/How-Do-I-regenerate-expired-CredHub-certificates-in-the-Log-Store's-creede-environment%3F)
