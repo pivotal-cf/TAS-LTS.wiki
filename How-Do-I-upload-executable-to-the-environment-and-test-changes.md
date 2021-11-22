@@ -6,7 +6,7 @@
     - `./cf_login` (in case of creede environment, for others just login to that environment via `cf login` command)
     - `bosh scp -d deployment-name ~/workspace/log-store-release/src/cmd/log-store/log-store log-store/0:/tmp/`
 - ssh on the specific log-store VM where has been copied binary, f.e:  
-    - bosh -d deployment-name ssh log-store/0
+    - `bosh -d deployment-name ssh log-store/0`
 - To become root, type `sudo -i`
 - Keep old binary in `/tmp/` folder 
     - `cd /var/vcap/packages/log-store && cp log-store /tmp/log-store-old`
