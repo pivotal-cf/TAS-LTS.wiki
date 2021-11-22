@@ -18,11 +18,11 @@
 **__After testing need to reset all changes__**
 
 - Put back binary 
-    - cd /var/vcap/packages/log-store && cp -rf /tmp/log-store-old ./log-store 
+    - `cd /var/vcap/packages/log-store && cp -rf /tmp/log-store-old ./log-store` 
 - Restart each job, where done changes
     - `monit restart job-name`
 - Remove all binaries that have been copied into `/tmp/`
-    - cd /tmp/ && rm -rf log-store-old
+    - `cd /tmp/ && rm -rf log-store-old`
 
 - **__Note:__** If necessary, exit the current shell via pressing `control+d` 
 - **__Note:__** For more information about Log Store see [Context doc](https://docs.google.com/document/d/1bK3Hs7A4pYF_MxsNsGKdyGqMI0i9_eIT_D9WHuw21sw/edit#heading=h.q5t40asolfxu)
