@@ -16,7 +16,7 @@
 
 Links:
 
-[Link to environment creation steps](https://github.com/pivotal-cf/TAS-LTS/wiki/Curriculum---OpsMan-and-Tiles)
+[Link to environment creation steps](https://github.com/pivotal-cf/TAS-LTS/wiki/Getting-Started-Guide)
 
 Notes:
 
