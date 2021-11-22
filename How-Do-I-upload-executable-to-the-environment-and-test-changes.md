@@ -2,11 +2,11 @@
     - `cd src/cmd/log-store` or `router` or `node-locator` and run the following command:
         - `env GOOS=linux GOARCH=amd64 go build -mod=vendor `
 - Copy binaries into `/tmp/` folder of the specific VM, f.e:
-    - `cd envs/creede/ `
-    - `./cf_login`
-    - `bosh scp -d app-log-store ~/workspace/log-store-release/src/cmd/log-store/log-store log-store/0:/tmp/`
+    - `cd envs/creede/ `(in case of creede environment which is local for the Log Store)
+    - `./cf_login` (in case of creede environment, for others just login to that environment via `cf login` command)
+    - `bosh scp -d deployment-name ~/workspace/log-store-release/src/cmd/log-store/log-store log-store/0:/tmp/`
 - ssh on the specific log-store VM where has been copied binary, f.e:  
-    - bosh -d app-log-store ssh log-store/0
+    - bosh -d deployment-name ssh log-store/0
 - To become root, type `sudo -i`
 - Keep old binary in `/tmp/` folder 
     - `cd /var/vcap/packages/log-store && cp log-store /tmp/log-store-old`
