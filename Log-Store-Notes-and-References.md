@@ -46,4 +46,4 @@
 - See also
     - [[How Do I Handle a Support Request?]]
     - [How Do I regenerate expired CredHub certificates in the Log Store's creede environment?](https://github.com/pivotal-cf/TAS-LTS/wiki/How-Do-I-regenerate-expired-CredHub-certificates-in-the-Log-Store's-creede-environment%3F)
-    - [How Do I upload executable to creede environment and test changes](https://github.com/pivotal-cf/TAS-LTS/wiki/How-Do-I-upload-executable-to-creede-environment-and-test-changes)
+    - [How Do I upload executable to the environment and test changes](https://github.com/pivotal-cf/TAS-LTS/wiki/How-Do-I-upload-executable-to-the-environment-and-test-changes)
