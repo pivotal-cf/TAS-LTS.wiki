@@ -6,7 +6,7 @@
 
 - How to generate and add new credentials in CredHub for the specific environment
 
-Use the following instruction for creating new credentials like passwords, users, certificates, certificate authorities, ssh keys, RSA keys, and arbitrary values (strings and JSON blobs) in the CredHub. For more information about CredHub API see [here](https://docs.cloudfoundry.org/api/credhub/version/2.9/)
+- Use the following instruction for creating new credentials like passwords, users, certificates, certificate authorities, ssh keys, RSA keys, and arbitrary values (strings and JSON blobs) in the CredHub. For more information about CredHub API see [here](https://docs.cloudfoundry.org/api/credhub/version/2.9/)
     - For creating new CA certificates, first of all, need login to the CredHub and for the specific environment need to export the following:
         - `export BOSH_ENV_NAME=corning`
         - `export BOSH_CLIENT=ops_manager`
