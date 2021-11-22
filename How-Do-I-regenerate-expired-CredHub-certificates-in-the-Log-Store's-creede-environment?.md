@@ -1,7 +1,9 @@
 - From `…/log-store-release/envs/creede` run credhub api to connect CredHub
 - The `credhub export` will show all credentials, it would be good to keep them in file to review expiration dates
 - To regenerate all certificates use the following script by giving output from the 2nd step as an input `<output_file_from_crede_export>`
-    - `for crt in `awk ‘/type: certificate/ {print curr} {curr=}’ <output_file_from_crede_export>`; do credhub regenerate -n $crt ; done`
+    - <pre><code>`for crt in `awk ‘/type: certificate/ {print curr} {curr=}’ <output_file_from_crede_export>`; 
+      do credhub regenerate -n $crt ; done
+      </pre></code>
 - Remove all cf related VMs:
     - `bosh delete-deployment -d cf`
 - Then recreate cf deployment via the following pipeline job: 
