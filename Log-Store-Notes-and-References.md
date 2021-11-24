@@ -38,6 +38,7 @@
     - InfluxDB, mTLS, Golang
 - Where can I go to get the full context?
     - [Context doc](https://docs.google.com/document/d/1bK3Hs7A4pYF_MxsNsGKdyGqMI0i9_eIT_D9WHuw21sw/edit#heading=h.viddevg8xjl7)
+         - [Support Playbook](https://docs.google.com/document/d/1bK3Hs7A4pYF_MxsNsGKdyGqMI0i9_eIT_D9WHuw21sw/edit#heading=h.viddevg8xjl7)
 - References
     - [Pipeline](https://runway-ci.eng.vmware.com/teams/tanzu-log-store/pipelines/log-store)
     - [Repository](https://github.com/pivotal/log-store-release)
