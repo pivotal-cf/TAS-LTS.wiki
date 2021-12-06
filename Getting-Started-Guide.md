@@ -35,12 +35,7 @@ f.e
 - Import tiles into the Ops Manager:
     - Go through the provided URL (`OM_TARGET=https...`)
     - Login to the Ops Manager by using credentials mentioned in point 5.e
-    - Go to the https://network.pivotal.io/ search products (for example Metric Store) choose realise and downland.
-    - Download App Metrics from https://console.cloud.google.com/
-        - Click Select project->appwatch
-        - From the left side choose Storage.
-        - Go to https://concourse.cf-denver.com/teams/healthwatch/pipelines/catalyst, from the menu bar choose healthwatch -> catalyst, then click tested product and click on first and get postfix of app-metrics… from URL.
-        - Go back to google console, choose catalyst-app to find a name which received from the concourse and downland it.
+    - Go to the https://network.pivotal.io/ search products (for example Metric Store) choose realise and downland Metric Store and App Metrics tiles.
     - Go back to Ops Manager ->  Click “Import Product” and import those files which downloaded earlier for metric-store and app-metrics (for app-metrics unzip file, right click->Get Info->and remove zip extension until app-metrics…).
     - Open “INSTALLATION DASHBOARD” and press “+” from the upper left side for two tiles. If you see which one has orange color, it indicates that additional configuration for the product tile is required before deployment. Click the product tile to complete its configuration. Add AZs and Networks and save:
         - Under “Place singleton jobs in“ - select last one
