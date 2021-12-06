@@ -46,5 +46,5 @@ f.e
         - Search “credentials” then “admin” and click on it for getting login and password
 - Renew created smith environment to have it 7 days:
     - ./smith renew -e env_name
-- **__Note:__** For more details about key features of the Ops Manager interface you can find here .
+- **__Note:__** For more details about key features of the Ops Manager interface you can find [here](https://docs.pivotal.io/ops-manager/2-10/pcf-interface.html#installation-dashboard)
 - **__Note:__** Run smith --help for information about the command line options or check out the examples.
