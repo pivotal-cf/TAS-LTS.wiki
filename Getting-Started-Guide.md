@@ -44,5 +44,7 @@ f.e
     - Get the environment from App Metrics and append env_name to the metrics.sys (for example metrics.sys.mellowapricot.cf-app.com) and go through this path.
         - Go to Ops Manager-> “INSTALLATION DASHBOARD” and click on “Small Footprint VMware Tanzu Application Service”
         - Search “credentials” then “admin” and click on it for getting login and password
+- Renew created smith environment to have it 7 days:
+    - ./smith renew -e env_name
 - **__Note:__** For more details about key features of the Ops Manager interface you can find here .
 - **__Note:__** Run smith --help for information about the command line options or check out the examples.
