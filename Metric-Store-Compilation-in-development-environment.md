@@ -20,10 +20,8 @@ For updating binary code we need to ssh VMS in Metric Store and update binary co
 
   ##### PCF environment.
   - For the PCF environment by logging `pcf-target [env-name]` we can get a bosh env configs by this command
-    ```
-    bosh env 
-    ```
-  - Copy and Paste in the terminal.
+  
+  - Doesn't need to Copy and Paste exports in the terminal.
 
 ### SSH to Metric Store VM
 - Next step is to SSH in one of VM in Metric Store.  
