@@ -11,11 +11,7 @@ For updating binary code we need to ssh VMS in Metric Store and update binary co
   Then set up the config is bosh.
     ```
     smith bosh [env-name] 
-    ```
-  - Then we already can get the bosh environments configs.
-    ```
-    smith bosh 
-    ```
+
   - Copy and Paste in the terminal.
 
   ##### PCF environment.
