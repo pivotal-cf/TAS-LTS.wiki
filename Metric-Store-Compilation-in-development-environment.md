@@ -10,8 +10,8 @@ For updating binary code we need to ssh VMS in Metric Store and update binary co
   by running `smith list` and getting the corresponding name.
   Then set up the config is bosh.
     ```
-    smith bosh [env-name] 
-
+    smith bosh [env-name]
+    ``` 
   - Copy and Paste in the terminal.
 
   ##### PCF environment.
