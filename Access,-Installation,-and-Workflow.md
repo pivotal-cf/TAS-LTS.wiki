@@ -3,9 +3,10 @@
 - Steps to obtain access
     - Create a GitHub account
     - Enable 2 factor authentication on it
-    - Reach out to Katie Tole via Slack or email with the following information
+    - Reach out to Justin Halliwill via [HelpNow+](https://help.vmware.com/) with the following information
         - Email
         - GitHub ID
+        - Notice about enabled 2FA
         - Request access to the following repos, whatever is necessary for your current responsibilities
             - Tooling
                 - https://github.com/pivotal-cf/denver-bash-it
@@ -18,6 +19,8 @@
             - Metric Store
                 - https://github.com/cloudfoundry/metric-store-rampup
                 - https://github.com/orgs/cloudfoundry/teams/cf-metric-store
+            - Healthwatch
+                - https://github.com/pivotal/healthwatch
         - GitHub orgs and corresponding teams
             - `pivotal-cf` org and `denver` team
             - `pivotal` org and `All-Pivotal` team
