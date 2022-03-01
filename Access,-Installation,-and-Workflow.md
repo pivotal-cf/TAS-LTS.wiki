@@ -3,10 +3,13 @@
 - Steps to obtain access
     - Create a GitHub account
     - Enable 2 factor authentication on it
-    - Reach out to Justin Halliwill via [HelpNow+](https://help.vmware.com/) with the following information
+    - Reach out to Justin Halliwill via [HelpNow+](https://help.vmware.com/create-ticket/134fca76-0819-4c43-afaa-4779e4b19944) with the following information
         - Email
         - GitHub ID
         - Notice about enabled 2FA
+        - Request access to the GitHub orgs and corresponding teams
+            - `pivotal-cf` org and `denver` team
+            - `pivotal` org and `All-Pivotal` team
         - Request access to the following repos, whatever is necessary for your current responsibilities
             - Tooling
                 - https://github.com/pivotal-cf/denver-bash-it
@@ -21,22 +24,20 @@
                 - https://github.com/orgs/cloudfoundry/teams/cf-metric-store
             - Healthwatch
                 - https://github.com/pivotal/healthwatch
-        - GitHub orgs and corresponding teams
-            - `pivotal-cf` org and `denver` team
-            - `pivotal` org and `All-Pivotal` team
-        - TBD:(Check, if the google account by VMWare e-mail should be created) Open HelpNow ticket.
-            - Request access to VMware GSuite
+         - Should create a google account by VMWare e-mail. Open [HelpNow+](https://help.vmware.com/create-ticket/134fca76-0819-4c43-afaa-4779e4b19944) ticket like the following
+            - In the `Description` field write the following: `Need Google Apps (vmware.com Gsuite) access`
+            - Add as a watcher Sargis Boyajyan and Justin Halliwill
         - Need to ask to add your name to LDAP group for log store Runway access.
         - Open the following links, request access and reach out to Piper.
             - https://drive.google.com/drive/u/1/folders/1dCo7qWysaGg5jyZQymb0eZQIVYVE0uYR
             - https://drive.google.com/drive/u/1/folders/1v8jze0GjW8u1_01Z4OjzgqMxwQHIedC3
-        - ...and GSuite folders
-            - Observability > Projects > App Metrics > Maintenance Mode
-            - Observability > Observability Data Services > Log Store > Log-store-LTS
-        - ...and access to `CF-Denver` project in GCP
-        - Go to https://www.lastpass.com/ and create account with VMWare e-mail
-        - Open HelpNow ticket
-            - LastPass access to `Shared-PCF Metrics`
+        - Request access to the following GSuite folders
+            - [Observability > Projects > App Metrics > Maintenance Mode](https://drive.google.com/drive/u/0/folders/1v8jze0GjW8u1_01Z4OjzgqMxwQHIedC3)
+            - [Observability > Observability Data Services > Log Store > Log-store-LTS](https://drive.google.com/drive/folders/1dCo7qWysaGg5jyZQymb0eZQIVYVE0uYR)
+        - Request to the team members give access to the `CF-Denver`, `CF-log-cache`, `CF-Log-Store-cfls`, `appwatch` projects in GCP
+        - Go to https://www.lastpass.com/ and create an account with VMWare e-mail
+        - Open [HelpNow+](https://help.vmware.com/create-ticket/134fca76-0819-4c43-afaa-4779e4b19944) ticket
+            - Request LastPass access to `Shared-PCF Metrics`, `Shared-CF- Log Cache (Pivotal ONLY)`, `Shared-CF-Denver-Pivotal`, `Shared-Cloud-Ops <--> Log Cache`, `Shared-Log-Store`, `Shared-observability-research` folders
         - TBD(The steps should be described)
             - VMware Slack workspace
         - Go to https://vmware.interrupt.ist/login, sign in with slack, select VMWare workspace and push Allow button. Use pcf-metrics team.
@@ -47,7 +48,7 @@
             - https://www.pivotaltracker.com/n/projects/2468309
             - https://www.pivotaltracker.com/n/projects/2484496
         - Request access to the `appwatch` GCP Project. **Tip:** Someone with owner permissions, such as a more senior member of the team, can get you much quicker access to this than you'd get from a support ticket.
-        - In case of any problems or need of new permissions out of this list, contact John Cornish or Sargis Boyajyan (jcornish@vmware.com, sboyajyan@vmware.com or @jcornish, @sboyajyan on Slack) to have this list updated.
+        - In case of any problems or need of new permissions out of this list, contact Sargis Boyajyan (sboyajyan@vmware.com or @sboyajyan on Slack) to have this list updated.
 - Installation
     - Workspace setup
         - Our tooling and guides assume the following convention: all repositories should be cloned under `~/workspace`, unless otherwise specified
