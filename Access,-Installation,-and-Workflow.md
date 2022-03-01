@@ -41,7 +41,7 @@
             - Interrupt.ist slack bot
         - Go to https://pair.ist/ , login with credentials from LastPass (search pair.ist).
             - pair.ist UI
-        - Reach out to one of the owners to request access to the following Pivotal Tracker projects:
+        - Reach out to one of the owners (f.e Sargis Boyajyan) to request access to the following Pivotal Tracker projects:
             - https://www.pivotaltracker.com/n/projects/2484496 (to pass all labs for onboarding process)
             - https://www.pivotaltracker.com/n/projects/2498477 (to manage tasks in the sprint planning)
         - In case of any problems or need of new permissions out of this list, contact Sargis Boyajyan (sboyajyan@vmware.com or @sboyajyan on Slack) to have this list updated.
