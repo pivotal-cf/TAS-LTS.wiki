@@ -3,7 +3,7 @@
 - Steps to obtain access
     - Create a GitHub account
     - Enable 2 factor authentication on it
-    - Reach out to Justin Halliwill via [HelpNow+](https://help.vmware.com/create-ticket/134fca76-0819-4c43-afaa-4779e4b19944) with the following information
+    - Reach out to Justin Halliwill (add as a watcher) via [HelpNow+](https://help.vmware.com/create-ticket/134fca76-0819-4c43-afaa-4779e4b19944) with the following information
         - Email
         - GitHub ID
         - Notice about enabled 2FA
@@ -27,14 +27,14 @@
          - Should create a google account by VMWare e-mail. Open [HelpNow+](https://help.vmware.com/create-ticket/134fca76-0819-4c43-afaa-4779e4b19944) ticket like the following
             - In the `Description` field write the following: `Need Google Apps (vmware.com Gsuite) access`
             - Add as a watcher Sargis Boyajyan and Justin Halliwill
-        - Need to ask to add your name to LDAP group for log store Runway access.
-        - Open the following links, request access and reach out to Piper.
+        - Need to ask to add your name to the LDAP group for log store Runway access. Reach out to someone from the Log Store team (Meri Yeghiazaryan or Gevorg Gevorgyan) to add your VMware username to the `log-store-release/ci/runway/tanzu-log-store-namespace.yml` file
+        - Open the following links, request access, and reach out to Piper.
             - https://drive.google.com/drive/u/1/folders/1dCo7qWysaGg5jyZQymb0eZQIVYVE0uYR
             - https://drive.google.com/drive/u/1/folders/1v8jze0GjW8u1_01Z4OjzgqMxwQHIedC3
         - Request access to the following GSuite folders
             - [Observability > Projects > App Metrics > Maintenance Mode](https://drive.google.com/drive/u/0/folders/1v8jze0GjW8u1_01Z4OjzgqMxwQHIedC3)
             - [Observability > Observability Data Services > Log Store > Log-store-LTS](https://drive.google.com/drive/folders/1dCo7qWysaGg5jyZQymb0eZQIVYVE0uYR)
-        - Request to the team members give access to the `CF-Denver`, `CF-log-cache`, `CF-Log-Store-cfls`, `appwatch` projects in GCP
+        - Request to the team members give access to the `CF-Denver`, `CF-log-cache`, `CF-Log-Store-cfls`, `appwatch` projects in GCP as an owner Role
         - Go to https://www.lastpass.com/ and create an account with VMWare e-mail
         - Open [HelpNow+](https://help.vmware.com/create-ticket/134fca76-0819-4c43-afaa-4779e4b19944) ticket
             - Request LastPass access to `Shared-PCF Metrics`, `Shared-CF- Log Cache (Pivotal ONLY)`, `Shared-CF-Denver-Pivotal`, `Shared-Cloud-Ops <--> Log Cache`, `Shared-Log-Store`, `Shared-observability-research` folders
@@ -45,8 +45,8 @@
         - Go to https://pair.ist/ , login with credentials from LastPass (search pair.ist).
             - pair.ist UI
         - Reach out to one of the owners to request access to the following Pivotal Tracker projects:
-            - https://www.pivotaltracker.com/n/projects/2468309
-            - https://www.pivotaltracker.com/n/projects/2484496
+            - https://www.pivotaltracker.com/n/projects/2484496 (to pass all labs for onboarding process)
+            - https://www.pivotaltracker.com/n/projects/2498477 (to manage tasks in the sprint planning)
         - Request access to the `appwatch` GCP Project. **Tip:** Someone with owner permissions, such as a more senior member of the team, can get you much quicker access to this than you'd get from a support ticket.
         - In case of any problems or need of new permissions out of this list, contact Sargis Boyajyan (sboyajyan@vmware.com or @sboyajyan on Slack) to have this list updated.
 - Installation
@@ -104,7 +104,7 @@ git clone git@github.com:pivotal/log-store-release.git
     - What should I do when I don't know what to do?
         - Find and send a message to the Slack channel most likely to be able to answer your question. Even if they don't know how to answer it, they'll probably point you to the channel that can (still try your best to target your question accurately, though).
 - Running App Metrics
-    - Option 1: Double click `Gradle/:applications:metrics/Tasks/application/run` to run APM in IntelliJ
+    - Option 1: `cd  ~/workspace/slack-catal/catalyst/platform-support/ && ./postgres -c -gc` to connect to the the Database via Docker which will be installed on your Mac, then navigate Gradle button and double click `Gradle/:applications/Tasks/application/run` to run APM in IntelliJ. After successfully running open localhost (localhost:8071) in browser with appropriate credentials to open AM
     - Option 2:
 
 ```shell
