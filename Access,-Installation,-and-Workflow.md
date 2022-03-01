@@ -41,7 +41,8 @@
             - Click on the `Find more workspaces` and navigate Vmware, Wavefront, and Pivotal to add those to the slack account
         - Go to https://vmware.interrupt.ist/login, sign in with slack, select VMWare workspace and push Allow button. Use pcf-metrics team.
             - Interrupt.ist slack bot
-        - Go to https://pair.ist/ , login with credentials from LastPass (search pair.ist).
+            - Add your name by slack's user id like previous names in the [mentionMappings](https://heyinterrupt.com/manage/team/XSS6ADF6N8VZ/admin/yaml) section
+        - Go to https://pair.ist/, login with credentials from LastPass (search pair.ist).
             - pair.ist UI
         - Reach out to one of the owners (f.e Sargis Boyajyan or @sboyajyan on Slack) to request access to the following Pivotal Tracker projects:
             - https://www.pivotaltracker.com/n/projects/2484496 (to pass all labs for onboarding process)
