@@ -31,7 +31,7 @@
         - Open the following links, request access to the following GSuite folders, and reach out to Piper
             - [Observability > Projects > App Metrics > Maintenance Mode](https://drive.google.com/drive/u/0/folders/1v8jze0GjW8u1_01Z4OjzgqMxwQHIedC3)
             - [Observability > Observability Data Services > Log Store > Log-store-LTS](https://drive.google.com/drive/folders/1dCo7qWysaGg5jyZQymb0eZQIVYVE0uYR)
-        - Request to the team members give access to the `CF-Denver`, `CF-log-cache`, `CF-Log-Store-cfls`, `appwatch` projects in GCP as an owner Role
+        - Request to the team members give access to the `CF-Denver`, `CF-log-cache`, `CF-Log-Store-cfls`, `appwatch` projects in GCP as an owner Role. **Tip**: Someone with owner permissions, such as a more senior member of the team, can get you much quicker access to this than you'd get from a support ticket.
         - Go to https://www.lastpass.com/ and create an account with VMWare e-mail
         - Open [HelpNow+](https://help.vmware.com/create-ticket/134fca76-0819-4c43-afaa-4779e4b19944) ticket
             - Request LastPass access to `Shared-PCF Metrics`, `Shared-CF- Log Cache (Pivotal ONLY)`, `Shared-CF-Denver-Pivotal`, `Shared-Cloud-Ops <--> Log Cache`, `Shared-Log-Store`, `Shared-observability-research` folders
@@ -44,7 +44,6 @@
         - Reach out to one of the owners to request access to the following Pivotal Tracker projects:
             - https://www.pivotaltracker.com/n/projects/2484496 (to pass all labs for onboarding process)
             - https://www.pivotaltracker.com/n/projects/2498477 (to manage tasks in the sprint planning)
-        - Request access to the `appwatch` GCP Project. **Tip:** Someone with owner permissions, such as a more senior member of the team, can get you much quicker access to this than you'd get from a support ticket.
         - In case of any problems or need of new permissions out of this list, contact Sargis Boyajyan (sboyajyan@vmware.com or @sboyajyan on Slack) to have this list updated.
 - Installation
     - Workspace setup
