@@ -35,8 +35,10 @@
         - Go to https://www.lastpass.com/ and create an account with VMWare e-mail
         - Open [HelpNow+](https://help.vmware.com/create-ticket/134fca76-0819-4c43-afaa-4779e4b19944) ticket
             - Request LastPass access to `Shared-PCF Metrics`, `Shared-CF- Log Cache (Pivotal ONLY)`, `Shared-CF-Denver-Pivotal`, `Shared-Cloud-Ops <--> Log Cache`, `Shared-Log-Store`, `Shared-observability-research` folders
-        - TBD(The steps should be described)
-            - VMware Slack workspace
+        - Add all necessary workspaces to the slack account
+            - Open Slack's application
+            - Click on the + on the upper left side of the window
+            - Click on the `Find more workspaces` and navigate Vmware, Wavefront, and Pivotal to add those to the slack account
         - Go to https://vmware.interrupt.ist/login, sign in with slack, select VMWare workspace and push Allow button. Use pcf-metrics team.
             - Interrupt.ist slack bot
         - Go to https://pair.ist/ , login with credentials from LastPass (search pair.ist).
