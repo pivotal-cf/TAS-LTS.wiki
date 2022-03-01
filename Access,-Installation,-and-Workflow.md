@@ -34,7 +34,7 @@
         - Request to the team members give access to the `CF-Denver`, `CF-log-cache`, `CF-Log-Store-cfls`, `appwatch` projects in GCP as an owner Role. **Tip**: Someone with owner permissions, such as a more senior member of the team, can get you much quicker access to this than you'd get from a support ticket.
         - Go to https://www.lastpass.com/ and create an account with VMWare e-mail
         - Open [HelpNow+](https://help.vmware.com/create-ticket/134fca76-0819-4c43-afaa-4779e4b19944) ticket
-            - Request LastPass access to `Shared-PCF Metrics`, `Shared-CF- Log Cache (Pivotal ONLY)`, `Shared-CF-Denver-Pivotal`, `Shared-Cloud-Ops <--> Log Cache`, `Shared-Log-Store`, `Shared-observability-research` folders
+            - Request LastPass access to `Shared-PCF Metrics`, `Shared-CF- Log Cache (Pivotal ONLY)`, `Shared-CF-Denver-Pivotal`, `Shared-Cloud-Ops <--> Log Cache`, `Shared-Log-Store`, `Shared-observability-research` folders. Add Justin Halliwill as a watcher.
         - Add all necessary workspaces to the slack account
             - Open Slack's application
             - Click on the + on the upper left side of the window
