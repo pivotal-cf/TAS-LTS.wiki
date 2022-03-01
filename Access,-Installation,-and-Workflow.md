@@ -44,6 +44,7 @@
             - Add your name by slack's user id like previous names in the [mentionMappings](https://heyinterrupt.com/manage/team/XSS6ADF6N8VZ/admin/yaml) section
         - Go to https://pair.ist/, login with credentials from LastPass (search pair.ist).
             - pair.ist UI
+            - For more details about Pairist see [here](https://heyinterrupt.com/help/plugin/pairist.v2)
         - Reach out to one of the owners (f.e Sargis Boyajyan or @sboyajyan on Slack) to request access to the following Pivotal Tracker projects:
             - https://www.pivotaltracker.com/n/projects/2484496 (to pass all labs for onboarding process)
             - https://www.pivotaltracker.com/n/projects/2498477 (to manage tasks in the sprint planning)
