@@ -104,7 +104,7 @@ git clone git@github.com:pivotal/log-store-release.git
     - What should I do when I don't know what to do?
         - Find and send a message to the Slack channel most likely to be able to answer your question. Even if they don't know how to answer it, they'll probably point you to the channel that can (still try your best to target your question accurately, though).
 - Running App Metrics
-    - Option 1: `cd  ~/workspace/catalyst/platform-support/ && ./postgres -c -gc` to connect to the the Database via Docker which will be installed on your Mac, then navigate Gradle button in the IntelliJ and double click `Gradle/:applications/Tasks/application/run` to run APM in IntelliJ. After successfully running open localhost (localhost:8071) in the browser with appropriate credentials to open AM. For credentials reach out to team members or navigate `cf-login-tas212` in the LastPass for username and password.
+    - Option 1: `cd  ~/workspace/catalyst/platform-support/postgres-with-certs && ./postgres -c -gc` to connect to the the Database via Docker which will be installed on your Mac, then navigate Gradle button in the IntelliJ and double click `Gradle/:applications/Tasks/application/run` to run APM in IntelliJ. After successfully running open localhost (localhost:8071) in the browser with appropriate credentials to open AM. For credentials reach out to team members or navigate `cf-login-tas212` in the LastPass for username and password.
     - Option 2:
 
 ```shell
