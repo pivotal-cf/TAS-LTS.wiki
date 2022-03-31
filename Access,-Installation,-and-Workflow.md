@@ -40,7 +40,6 @@
             - Click on the `+` on the upper left side of the window
             - Click on the `Find more workspaces` and navigate Vmware, Wavefront, and Pivotal to add those to the slack account
         - Go to https://vmware.interrupt.ist/login, sign in with slack, select VMWare workspace and push Allow button. Use pcf-metrics team.
-            - Interrupt.ist slack bot
             - Add your name by slack's user id like previous names in the [mentionMappings](https://heyinterrupt.com/manage/team/XSS6ADF6N8VZ/admin/yaml) section
         - Go to https://pair.ist/, login with credentials from LastPass (search pair.ist).
             - pair.ist UI
