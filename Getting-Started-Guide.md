@@ -19,16 +19,16 @@
     - To see all claimed ToolSmiths environments call:
 `TOOLSMITHS_API_TOKEN=API_TOKEN ./smith list`
 f.e the API_TOKEN could be 0c60a5d3-e1ee-496d-81d9-3f17470444f8
-    - To see all environment names, call:
+    - To see all known pool names, call:
 `TOOLSMITHS_API_TOKEN=API_TOKEN ./smith claim`
-    - To claim environment with the specified version call:
-`TOOLSMITHS_API_TOKEN=API_TOKEN ./smith claim -p ENV_NAME`
-f.e the ENV_NAME could be us_2_7_lts (recommended)
-    - To use it as default environment call:
+    - To claim the environment with the specified pool version call the following:
+`TOOLSMITHS_API_TOKEN=API_TOKEN ./smith claim -p ANY_POOL_NAME`
+f.e the ANY_POOL_NAME could be us_2_12_lts (recommended). In case of some problem with specified POOL_NAME during claim choose another one.
+    - To use it as the default environment call:
 `export TOOLSMITHS_ENVIROMENT_NAME=ENV_NAME`
     - To get the credentials (username, passwd) for login to Ops Manager call:
 `TOOLSMITHS_API_TOKEN= API_TOKEN ./smith om`
-f.e 
+f.e after that command you will see in the terminal all the necessary info like the following:
         - `export OM_TARGET=https://pcf.rodered.cf-app.com`
         - `export OM_USERNAME=pivotalcf`
         - `export OM_PASSWORD=some_password` 
