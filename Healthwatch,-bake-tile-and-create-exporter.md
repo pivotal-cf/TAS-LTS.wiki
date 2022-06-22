@@ -1,5 +1,5 @@
 1. Clone denver-bash-it project in ~/workspace directory 
-   <pre><code>git clone git@github.com:pivotal-cf/denver-bash-it)</pre></code>
+   <pre><code>git clone git@github.com:pivotal-cf/denver-bash-it</pre></code>
 2. Need to make some changes before running ./install.sh healthwatch
 3. It is running commands of `denver-bash-it/install/healthwatch.sh` file.
 4. On this file you should change ruby version `ruby_version=$(cat $HOME/workspace/pcf-tile-pipeline/.ruby-version)` instead `ruby_version=2.6.8`
