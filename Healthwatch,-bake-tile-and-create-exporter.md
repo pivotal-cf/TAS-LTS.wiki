@@ -6,7 +6,7 @@
 5. You can get an error if the projects exist in your workspace dir, check projects, and comment on the lines
 6. Also I got a error for last line, but it wasn't necessary for me.   
     `cf install-plugin -f "$(cd $(dirname $0); pwd -P)/pcf-event-alerts-cli-plugin-macosx64-1.1.1"`
-7. Run  
+7. Run:  
     <pre><code>cd ~/workspace/denver-bash-it 
    ./install.sh healthwatch</pre></code> 
 8. Check if do you have google cloud (`gsutil version`). 
