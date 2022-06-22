@@ -14,7 +14,6 @@
 10. RUN: 
     <pre><code>~/workspace/healthwatch/scripts/bake.sh ~/workspace/healthwatch/</pre></code> 
 11. For creating exporter to RUN commands:
-    <pre><code>RELEASE_VERSION=2.2.1-build.11
-    METADATA_FILE_NAME=healthwatch-pas-exporter.yml
-    PREBUILT_RELEASE_DIR=~/workspace/healthwatch/releases/release-tarballs TILE_NAME=p-healthwatch2-pas-exporter ./scripts/bake.sh</pre></code>
+    <pre><code>cd ~/workspace/healthwatch
+    RELEASE_VERSION=2.2.1-build.11 METADATA_FILE_NAME=healthwatch-pas-exporter.yml PREBUILT_RELEASE_DIR=~/workspace/healthwatch/releases/release-tarballs TILE_NAME=p-healthwatch2-pas-exporter ./scripts/bake.sh</pre></code>
 
