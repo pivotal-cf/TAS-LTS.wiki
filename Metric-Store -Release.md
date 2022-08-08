@@ -1,13 +1,13 @@
 # Metric Store release 
 
 ### When release processes runs already but need to make some changes in code.
-When already run Bake-final-tile and prepare to the next release, but needs to make changes in code MS doesn't have rollback functionality and you should make rollback manually.
+When already run `Bake-final-tile` and prepare to the next release, but needs to make changes in code MS doesn't have rollback functionality and you should make rollback manually.
 To avoid that kind of errors
-   1. when run: bosh -n create-release..
-Release 'metric-store' version '1.5.5' already exists
-Because the bosh command will create some yml files and commit, but you already have those files
-   2. when run: git tag "${tag_name}" ${final_release_sha}
-fatal: tag 'v1.5.5' already exists
+   1. when run: `bosh -n create-release..`
+      Release 'metric-store' version '1.5.5' already exists
+      Because the bosh command will create some yml files and commit, but you already have those files
+   2. when run: `git tag "${tag_name}" ${final_release_sha}`
+`fatal: tag 'v1.5.5' already exists
    
       
 #### In the first step need to remove the version tag from GitHub to avoid 2nd issue.
