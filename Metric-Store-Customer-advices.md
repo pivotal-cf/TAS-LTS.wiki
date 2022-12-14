@@ -1,0 +1,38 @@
+Before running the Curl command, in the outside VM create the curl-format.txt file and write this in the file this JSON, Run the following command for this approach. 
+
+
+echo "{\n
+"time_redirect": %{time_redirect},\n
+"time_namelookup": %{time_namelookup},\n
+"time_connect": %{time_connect},\n
+"time_appconnect": %{time_appconnect},\n
+"time_pretransfer": %{time_pretransfer},\n
+"time_starttransfer": %{time_starttransfer},\n
+"time_total": %{time_total},\n
+"size_request": %{size_request},\n
+"size_upload": %{size_upload},\n
+"size_download": %{size_download},\n
+"size_header": %{size_header}\n
+}\n" > curl-format.txt
+
+
+
+Here are explained the steps https://discuss.devopscube.com/t/how-to-find-response-time-using-curl-request/436, it is for getting information about request duration.
+
+
+And also set those variables 
+export SERVICE_DOMAIN=your account domain
+export sourceId=some application source id(guid)
+
+Then run this curl query in the terminal.
+
+curl -k -H  "Authorization: $(cf oauth-token)" -G -v -w "@curl-format.txt" "https://metric-store.$SERVICE_DOMAIN/api/v1/query_range" --data-urlencode "query=cpu{source_id=\"$sourceId\"}" --data-urlencode "start=1670853000" --data-urlencode "end=1670939400" --data-urlencode 'step=60s'
+
+
+Next, SSH the one of Metric Store VM and run the following commands:
+Go to the certs directory:
+cd /var/vcap/jobs/metric-store/config/certs
+create a curl-format.txt file, like the outside VM example, by running the same script.
+
+export sourceId=some application source id(guid)
+curl https://localhost:8080/api/v1/query_range  -v -w "@curl-format.txt"  --data-urlencode "query=cpu{source_id=\"sourceId\"}" --data-urlencode "start=1670853000"   --data-urlencode "end=1670939400" --data-urlencode 'step=60s'  --cacert metric_store_metrics_server_ca.crt --cert metric_store_metrics_client.crt --key metric_store_metrics_client.key -k
