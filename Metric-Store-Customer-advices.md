@@ -16,12 +16,14 @@ Before running the Curl command, in the outside VM create the curl-format.txt fi
 </pre></code>
 
 
-Here are explained the steps https://discuss.devopscube.com/t/how-to-find-response-time-using-curl-request/436, it is for getting information about request duration.
+[Here](https://discuss.devopscube.com/t/how-to-find-response-time-using-curl-request/436,) are explained the steps it is for getting information about request duration.
 
 
 And also set those variables 
 * export SERVICE_DOMAIN=your account domain
 * export sourceId=some application source id(guid)
+* "start=1670853000"    //date format should be like this: 10 symbols and finishing tree 0 otherwise will get this type of error `exceeded maximum resolution of 11,000 points per timeseries. Try decreasing the query resolution`  
+*   "end=1670939400"
 
 Then run this curl query in the terminal.
 
