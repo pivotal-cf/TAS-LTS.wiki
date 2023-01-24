@@ -1,3 +1,14 @@
+The main Metrics for getting information dropped points are: 
+- `metric_store_ingress_points_total`
+- `metric_store_nozzle_egress_points_total`
+- `metric_store_nozzle_dropped_points_tota`
+
+![Screen Shot 2023-01-24 at 12 22 48](https://user-images.githubusercontent.com/77342893/214244878-24ab1ce0-6121-4009-9977-d811f62af1a4.png)
+
+
+
+
+
 Before running the Curl command, in the outside VM create the curl-format.txt file and write this in the file this JSON, Run the following command for this approach. 
 
 <pre><code>echo "{\n
