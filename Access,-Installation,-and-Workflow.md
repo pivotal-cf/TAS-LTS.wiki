@@ -32,9 +32,17 @@
             - [Observability > Projects > App Metrics > Maintenance Mode](https://drive.google.com/drive/u/0/folders/1v8jze0GjW8u1_01Z4OjzgqMxwQHIedC3)
             - [Observability > Observability Data Services > Log Store > Log-store-LTS](https://drive.google.com/drive/folders/1dCo7qWysaGg5jyZQymb0eZQIVYVE0uYR)
         - Request to the team members give access to the `CF-Denver`, `CF-log-cache`, `CF-Log-Store-cfls`, `appwatch` projects in GCP as an owner Role. **Tip**: Someone with owner permissions, such as a more senior member of the team, can get you much quicker access to this than you'd get from a support ticket.
-        - Go to https://www.lastpass.com/ and create an account with VMWare e-mail
-        - Open [HelpNow+](https://help.vmware.com/create-ticket/134fca76-0819-4c43-afaa-4779e4b19944) ticket
-            - Request LastPass access to `Shared-PCF Metrics`, `Shared-CF- Log Cache (Pivotal ONLY)`, `Shared-CF-Denver-Pivotal`, `Shared-Cloud-Ops <--> Log Cache`, `Shared-Log-Store`, `Shared-observability-research` folders. Add Justin Halliwill as a watcher.
+        - 1Password access is requested via [TOBSSRE JIRA](https://confluence.eng.vmware.com/display/OBR/Access+and+Permissions#AccessandPermissions-RequestingAccessandPermissionsrelatedchanges(includingde-provisioning)) request access to the TOBs 1Password and the aoa and aoa-legacy vault
+            - Install 1Password and the CLI with Homebrew 
+              - brew install --cask 1password # 1password desktop agent
+              - brew install --cask 1password-cli # 1Password cli
+              - xcode-select --install # The cli also requires xcode so if that is not installed install it
+            - Configure the 1Password Desktop Client
+              - Login and open preferences
+              - Enable Touch Id
+              - ![1Password-TouchId](https://user-images.githubusercontent.com/26228421/223491165-628a9a8e-5a04-4df2-887a-1917d6d02e43.png)
+              - Connect with CLI to allow the CLI to access the 1Password vault
+              - ![1Password-CLI](https://user-images.githubusercontent.com/26228421/223491297-ffd09a63-934d-4b6b-b93d-a933794ca147.png)
         - Add all necessary workspaces to the slack account
             - Open Slack's application
             - Click on the `+` on the upper left side of the window
@@ -103,7 +111,7 @@ git clone git@github.com:pivotal/log-store-release.git
     - What should I do when I don't know what to do?
         - Find and send a message to the Slack channel most likely to be able to answer your question. Even if they don't know how to answer it, they'll probably point you to the channel that can (still try your best to target your question accurately, though).
 - Running App Metrics
-    - Option 1: `cd  ~/workspace/catalyst/platform-support/postgres-with-certs && ./postgres -c -gc` to connect to the the Database via Docker which will be installed on your Mac, then navigate Gradle button in the IntelliJ and double click `Gradle/:applications/Tasks/application/run` to run APM in IntelliJ. After successfully running open localhost (localhost:8071) in the browser with appropriate credentials to open AM. For credentials reach out to team members or navigate `cf-login-tas212` in the LastPass for username and password.
+    - Option 1: `cd  ~/workspace/catalyst/platform-support/postgres-with-certs && ./postgres -c -gc` to connect to the the Database via Docker which will be installed on your Mac, then navigate Gradle button in the IntelliJ and double click `Gradle/:applications/Tasks/application/run` to run APM in IntelliJ. After successfully running open localhost (localhost:8071) in the browser with appropriate credentials to open AM. For credentials reach out to team members or navigate `cf-login-tas212` in the 1Password for username and password.
     - Option 2:
 
 ```shell
