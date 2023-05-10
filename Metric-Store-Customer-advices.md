@@ -48,3 +48,16 @@ Go to the certs directory:
 
 * export sourceId=some application source id(guid)
 <pre><code>curl https://localhost:8080/api/v1/query_range  -v -w "@curl-format.txt"  --data-urlencode "query=cpu{source_id=\"sourceId\"}" --data-urlencode "start=1670853000"   --data-urlencode "end=1670939400" --data-urlencode 'step=60s'  --cacert metric_store_metrics_server_ca.crt --cert metric_store_metrics_client.crt --key metric_store_metrics_client.key -k</pre></code>
+
+On each Metric Store VMs run the following commands and send us the outputs:
+<pre><code>cd /var/vcap/store/metric-store && du -sh * && ls -la && df -h .
+cd /var/vcap/store/metric-store/influxdb && du -sh * && ls -la
+cd /var/vcap/store/metric-store/handoff && du -sh * && ls -la
+</pre></code>
+
+Send the output of the following commands on each Metric Store VMs.
+<pre><code>cd /var/vcap/jobs/metric-store/config/certs
+curl https://localhost:6061/metrics --cacert metric_store_metrics_server_ca.crt --cert metric_store_metrics_client.crt --key metric_store_metrics_client.key -k | grep metric_store_nozzle
+curl https://localhost:6060/metrics --cacert metric_store_metrics_server_ca.crt --cert metric_store_metrics_client.crt --key metric_store_metrics_client.key -k | grep metric_store 
+curl https://localhost:6065/metrics --cacert metric_store_metrics_server_ca.crt --cert metric_store_metrics_client.crt --key metric_store_metrics_client.key -k | grep metric_store_
+</pre></code>
