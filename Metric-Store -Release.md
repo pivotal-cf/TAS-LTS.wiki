@@ -11,15 +11,20 @@
 - Add version cloning into OSM
 - Run [OSSPI pipeline](https://runway-ci.eng.vmware.com/teams/tobs-k8s-group/pipelines/osspi-metric-store) with new version(added in OSM)
 - After getting lisence file run following commands for getting ODP file 
-  <pre><code>git clone https://gitlab.eng.vmware.com/core-build/odpclients.git
-  /usr/bin/python3 -m venv venv
+  <pre><code>git clone https://gitlab.eng.vmware.com/core-build/odpclients.git</pre></code>
+  In odpclients/etc/config.txt file neet to be added the following field
+   - username(gitlab)
+   - password(gitlab) 
+   - APIKey(gitlab) e.i. hmanukyan@vmware.com:$API_TOKEN 
+  <pre><code>/usr/bin/python3 -m venv venv
   source venv/bin/activate
   which python
-  Update pip version before running last scripts, show in warning part
+  #Update pip version before running last scripts, show in warning part
   python -m pip install -r etc/build-requirements.txt
   python -m pip install -r etc/requirements.txt
   python odpctl.py --help
-  python odpctl.py skeleton -d  VMware-p-metric-store-1.6.0-ODP -id "34572" -pull_src
+  #id is a OSM release id 
+  python odpctl.py skeleton -d  VMware-p-metric-store-1.6.0-ODP -id "34835" -pull_src 
   </pre></code>
 - upload OSL file to [gcs](https://console.cloud.google.com/storage/browser/p-metric-store-release/osl)
 - [CI] run [Push to Pivnet](https://concourse.cf-denver.com/teams/metric-store-log-cache/pipelines/acceptance/jobs/Push%20to%20Pivnet)
