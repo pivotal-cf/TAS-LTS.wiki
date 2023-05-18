@@ -1,5 +1,21 @@
 # Metric Store release 
 
+- [CI] bump version by updating [metadata.yml](https://console.cloud.google.com/storage/browser/_details/p-metric-store-release/pivnet/metadata.yml?project=cf-loggregator-log-cache)
+- [CI]run [build-final-release](https://concourse.cf-denver.com/teams/metric-store-log-cache/pipelines/acceptance/jobs/build-final-release)
+- [VERIFY] new release commit including a new final_release
+- [VERIFY] metric-store-release tagged at appropriate commit
+- [VERIFY] draft github release (no release notes yet)
+
+/usr/bin/python3 -m venv venv
+source venv/bin/activate
+which python
+Update pip version before running last scripts, show in warning part
+python -m pip install -r etc/build-requirements.txt
+python -m pip install -r etc/requirements.txt
+python odpctl.py --help
+
+
+
 ### When release processes run already but need to make some changes in code.
 When already run `Bake-final-tile` and preparing for the next release, but needs to make changes in code MS doesn't have rollback functionality and you should make rollback manually.
 To avoid that kind of errors
