@@ -5,6 +5,15 @@
 - [VERIFY] new release commit including a new final_release
 - [VERIFY] metric-store-release tagged at appropriate commit
 - [VERIFY] draft github release (no release notes yet)
+- [VERIFY] [bosh.io](https://bosh.io/releases/github.com/cloudfoundry/metric-store-release?all=1) contains new final release
+- Publish github release with changelog from this story
+- [CI] run [Bake Final Tile](https://concourse.cf-denver.com/teams/metric-store-log-cache/pipelines/acceptance/jobs/Bake%20Final%20Tile) will create release candidate final tile 
+- upload OSL file to [gcs](https://console.cloud.google.com/storage/browser/p-metric-store-release/osl)
+- [CI] run [Push to Pivnet](https://concourse.cf-denver.com/teams/metric-store-log-cache/pipelines/acceptance/jobs/Push%20to%20Pivnet)
+- Update release documentation
+- Edit [release on PivNet](https://network.pivotal.io/products/p-metric-store) and make public
+
+
 
 /usr/bin/python3 -m venv venv
 source venv/bin/activate
