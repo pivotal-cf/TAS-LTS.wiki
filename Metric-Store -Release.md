@@ -17,7 +17,7 @@
   In odpclients/etc/config.txt file neet to be added the following field
    - username(gitlab)
    - password(gitlab) 
-   - APIKey(gitlab) e.i. hmanukyan@vmware.com:$API_TOKEN 
+   - APIKey(OSM credentials) e.i. hmanukyan@vmware.com:$API_TOKEN 
   <pre><code>/usr/bin/python3 -m venv venv
   source venv/bin/activate
   which python
