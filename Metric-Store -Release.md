@@ -15,8 +15,8 @@
 - After getting lisence file run following commands for getting ODP file 
   <pre><code>git clone https://gitlab.eng.vmware.com/core-build/odpclients.git</pre></code>
   In odpclients/etc/config.txt file neet to be added the following field
-   - username(gitlab)
-   - password(gitlab) 
+   - username(osm)
+   - password(osm) 
    - APIKey(OSM credentials) e.i. hmanukyan@vmware.com:$API_TOKEN 
   <pre><code>/usr/bin/python3 -m venv venv
   source venv/bin/activate
