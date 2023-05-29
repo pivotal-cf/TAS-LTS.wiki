@@ -49,9 +49,9 @@ Go to the certs directory:
 * export sourceId=some application source id(guid)
 <pre><code>curl https://localhost:8080/api/v1/query_range  -v -w "@curl-format.txt"  --data-urlencode "query=cpu{source_id=\"sourceId\"}" --data-urlencode "start=1670853000"   --data-urlencode "end=1670939400" --data-urlencode 'step=60s'  --cacert metric_store_metrics_server_ca.crt --cert metric_store_metrics_client.crt --key metric_store_metrics_client.key -k</pre></code>
 
-where $OAUTH_TOKEN is cf oauth-token result and $CAPI_ADDR_EXTERNAL is should be copied from bpm.yml as which explained from point2 and $source_id  can get from App Metrics browser like we do today.
+where $OAUTH_TOKEN is cf oauth-token result and $CAPI_ADDR_EXTERNAL is should be copied from bpm.yml (/var/vcap/data/jobs/metric-store-cf-auth-proxy/846e6cabee579846dc9bca291555a291dc37860a/config/bpm.yml) and $source_id  can get from App Metrics browser like we do today.
 
-<pre><code>curl -H "Authorization: $OAUTH_TOKEN" -G --connect-timeout 20 "$CAPI_ADDR_EXTERNAL/v3/apps/$source_Id"</pre></code>
+<pre><code>curl -H "Authorization: $OAUTH_TOKEN" -v -w "@curl-format.txt" "$CAPI_ADDR_EXTERNAL/v3/apps/$source_Id"</pre></code>
 
 
 On each Metric Store VMs run the following commands and send us the outputs:
