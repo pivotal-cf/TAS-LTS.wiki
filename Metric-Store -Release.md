@@ -28,6 +28,9 @@
   #id is an OSM release id 
   python odpctl.py skeleton -d  VMware-p-metric-store-1.6.0-ODP -id "34835" -pull_src 
   </pre></code>
+- Tar the resulting file: `tar -czvf <FILE_NAME>.tgz <OUTPUT_FOLDER_NAME>`.
+  <pre><code>tar -czvf VMware-app-metrics-2.2.0-ODP.tgz VMware-app-metrics-2.2.0-ODP</pre></code>
+- [Upload alongside the release on Tanzu Network](https://docs.google.com/document/d/1JYQ0C2PfU-D4kUO8sU91_nXfhUsxqHO0Tvr047eeIYs/edit#bookmark=id.fvpr0dbmk3ic)
 - upload OSL file to [gcs](https://console.cloud.google.com/storage/browser/p-metric-store-release/osl)
 - [CI] run [Push to Pivnet](https://concourse.cf-denver.com/teams/metric-store-log-cache/pipelines/acceptance/jobs/Push%20to%20Pivnet)
 - Update release documentation
