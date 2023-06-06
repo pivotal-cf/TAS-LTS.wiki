@@ -32,7 +32,7 @@
             - [Observability > Projects > App Metrics > Maintenance Mode](https://drive.google.com/drive/u/0/folders/1v8jze0GjW8u1_01Z4OjzgqMxwQHIedC3)
             - [Observability > Observability Data Services > Log Store > Log-store-LTS](https://drive.google.com/drive/folders/1dCo7qWysaGg5jyZQymb0eZQIVYVE0uYR)
         - Request to the team members give access to the `CF-Denver`, `CF-log-cache`, `CF-Log-Store-cfls`, `appwatch` projects in GCP as an owner Role. **Tip**: Someone with owner permissions, such as a more senior member of the team, can get you much quicker access to this than you'd get from a support ticket.
-        - 1Password access is requested via [TOBSSRE JIRA](https://confluence.eng.vmware.com/display/OBR/Access+and+Permissions#AccessandPermissions-RequestingAccessandPermissionsrelatedchanges(includingde-provisioning)) request access to the TOBs 1Password and the aoa and aoa-legacy vault
+        - 1Password access is requested via [TOBSSRE JIRA](https://confluence.eng.vmware.com/display/OBR/Requesting+Access+and+Permissions#RequestingAccessandPermissions-Existinguserneedsadditionalaccess) request access to the TOBs 1Password and the aoa and aoa-legacy vault
             - Install 1Password and the CLI with Homebrew 
               - brew install --cask 1password # 1password desktop agent
               - brew install --cask 1password-cli # 1Password cli
