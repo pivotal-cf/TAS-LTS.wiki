@@ -15,10 +15,10 @@
     - Install golang by these instructions: https://golang.org/doc/install 
     - In terminal call `git clone git@github.com:pivotal/smith.git && cd smith && go install`
 - Setup Toolsmith environment:
-    - Get API_TOKEN searching “toolsmiths-api-token” in LastPass.
+    - Get API_TOKEN searching “toolsmiths-api-token” in 1Password.
     - To see all claimed ToolSmiths environments call:
 `TOOLSMITHS_API_TOKEN=API_TOKEN ./smith list`
-f.e the API_TOKEN could be 0c60a5d3-e1ee-496d-81d9-3f17470444f8
+f.e the API_TOKEN could be 972ff286-0252-44c0-87a8-c63c38cca101
     - To see all known pool names, call:
 `TOOLSMITHS_API_TOKEN=API_TOKEN ./smith claim`
     - To claim the environment with the specified pool version call the following:
