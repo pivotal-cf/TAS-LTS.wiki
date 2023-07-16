@@ -28,7 +28,7 @@
 	- 2.1 Change in file '_catalyst/ci/scripts/set-pipeline.sh_' every line with path of your previous environment to your new environment path (usually they are on lines 27,28,34,35,36,38)
 	- 2.2 Change in file '_catalyst/ci/tasks/install-tile-on-acceptance.yml_', in section '_network-properties->network->name: hw-new_created_environment_name-pas-subnet_' (usually on line 43).
 	- 2.3 Same for '_catalyst/applications/metric/build.gradle.kts_' '_sysDoman=sys.hw-your_new_environment_name.cf-denver.com_' (usually on line 77).
-	- 2.4 Change in file '_catalyst/platform-support/scripts/create-uaa-client.sh_' on line 10 the lastpass path to your newly cloned '_cf-login-pas28_' name.
+	- 2.4 Change in file '_catalyst/platform-support/scripts/create-uaa-client.sh_' on line 10 the 1Password path to your newly cloned '_cf-login-tas40_' name.
 
 (run set-pipeline.sh script)
 
