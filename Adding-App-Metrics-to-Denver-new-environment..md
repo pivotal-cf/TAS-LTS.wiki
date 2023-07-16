@@ -1,7 +1,7 @@
 **Lastpass credentials generation**
 
 0. Login to 1Password
-	- 0.1 Find for example '_ops-manager-4-0_' in folder '_AOA Legacy/Logins_'.
+	- 0.1 Find for example '_ops-manager-4-0_' in folder '_AOA Legacy/Logins_' or just search 'keyword'.
 	- 0.2 Clone that folder.
 	- 0.3 Change URL to your environment URL, save.
 	- 0.4 Change name(whatever you want, just pay attention that you will use that name in the future so you can specify the version of ops manager).
