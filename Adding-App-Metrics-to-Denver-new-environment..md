@@ -1,13 +1,13 @@
 **Lastpass credentials generation**
 
-0. Login to lastpass
-	- 0.1 Find '_ops-manager_' in folder '_Shared-PCF Metrics\Acceptance_'.
+0. Login to 1Password
+	- 0.1 Find for example '_ops-manager-4-0_' in folder '_AOA Legacy/Logins_'.
 	- 0.2 Clone that folder.
-	- 0.3 Change url to your environment url, save.
-	- 0.4 Change name(whatever you want, just pay attention that you will use that name in future so you can specify the version of ops manager).
-	- 0.5 Find '_cf-login-pas28_' in same folder as '_ops-manager_'.
+	- 0.3 Change URL to your environment URL, save.
+	- 0.4 Change name(whatever you want, just pay attention that you will use that name in the future so you can specify the version of ops manager).
+	- 0.5 Find '_cf-login-tas40_' in same folder as '_ops-manager_'.
 	- 0.5 Clone that.
-	- 0.6 Change login url to your new environment login url.
+	- 0.6 Change the login URL to your new environment login URL.
 	- 0.7 Change name (same logic as in step 0.4)
 	- 0.8 Change domain to '_sys.hw.your_new_doman.cf-denver.com_'.
 	- 0.9 Login to your newly created ops manager.
@@ -15,8 +15,8 @@
 	- 0.11 Open '_Credentials_' tab.
 	- 0.12 Find '_Admin credentials_' in UAA section and click on '_Link to credentials_'.
 	- 0.13 Copy password.
-	- 0.14 Open in lastpass your copied folder of '_cf-login-pas28_'.
-	- 0.15 Paste password in 'password' section. 
+	- 0.14 Open in 1Password your copied folder of '_cf-login-pas40_'.
+	- 0.15 Paste the password in the 'password' section. 
 
 
 (Shell scripts changes)
