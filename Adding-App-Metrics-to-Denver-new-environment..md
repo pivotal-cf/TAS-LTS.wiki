@@ -1,4 +1,4 @@
-**Lastpass credentials generation**
+**1Password credentials generation**
 
 0. Login to 1Password
 	- 0.1 Find for example '_ops-manager-4-0_' in folder '_AOA Legacy/Logins_' or just search 'keyword'.
