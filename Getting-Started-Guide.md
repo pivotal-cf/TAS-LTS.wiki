@@ -1,16 +1,16 @@
 - [[Curriculum]] > [[Getting Started Guide]]
 - 
 - 1Password access is requested via [TOBSSRE JIRA](https://confluence.eng.vmware.com/display/OBR/Requesting+Access+and+Permissions#RequestingAccessandPermissions-RequestingAccessandPermissionsrelatedchanges(includingde-provisioning)) request access to the TOBs 1Password and the aoa and aoa-legacy vault
-            - Install 1Password and the CLI with Homebrew 
-              - brew install --cask 1password # 1password desktop agent
-              - brew install --cask 1password-cli # 1Password cli
-              - xcode-select --install # The cli also requires xcode so if that is not installed install it
-            - Configure the 1Password Desktop Client
-              - Login and open preferences
-              - Enable Touch Id
-              - ![1Password-TouchId](https://user-images.githubusercontent.com/26228421/223491165-628a9a8e-5a04-4df2-887a-1917d6d02e43.png)
-              - Connect with CLI to allow the CLI to access the 1Password vault
-              - ![1Password-CLI](https://user-images.githubusercontent.com/26228421/223491297-ffd09a63-934d-4b6b-b93d-a933794ca147.png)
+    - Install 1Password and the CLI with Homebrew 
+        - brew install --cask 1password # 1password desktop agent
+        - brew install --cask 1password-cli # 1Password cli
+        - xcode-select --install # The cli also requires xcode so if that is not installed install it
+    - Configure the 1Password Desktop Client
+        - Login and open preferences
+        - Enable Touch Id
+        - ![1Password-TouchId](https://user-images.githubusercontent.com/26228421/223491165-628a9a8e-5a04-4df2-887a-1917d6d02e43.png)
+        - Connect with CLI to allow the CLI to access the 1Password vault
+        - ![1Password-CLI](https://user-images.githubusercontent.com/26228421/223491297-ffd09a63-934d-4b6b-b93d-a933794ca147.png)
 - Install Toolsmith:
     - Install golang by these instructions: https://golang.org/doc/install 
     - In terminal call `git clone git@github.com:pivotal/smith.git && cd smith && go install`
