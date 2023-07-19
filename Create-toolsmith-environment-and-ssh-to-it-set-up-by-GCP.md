@@ -13,7 +13,7 @@
 
 1. Generate a public key:
 
-*** sudo ssh-keygen -t rsa -f /var/folders/id_rsa -C myeghiazarya@vmware.com -b 2048
+*  sudo ssh-keygen -t rsa -f /var/folders/id_rsa -C myeghiazarya@vmware.com -b 2048
 
  add it in the [GCP](https://console.cloud.google.com/home/dashboard?project=pcf-metrics-den-appwatch) appwatch project -> Compute Engine -> Metadata section
 Run the following command from terminal:
