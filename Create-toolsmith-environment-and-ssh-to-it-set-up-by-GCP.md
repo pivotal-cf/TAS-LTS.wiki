@@ -26,15 +26,15 @@
 6. From envName-ops-manager VM which is located in the GCP navigate `External IP address` then copy IP to set as `BOSH_ALL_PROXY` variable's `IPFromGCP` like this: `export BOSH_ALL_PROXY="ssh+socks5://myeghiazarya@35.239.150.70:22?private-key=/var/folders/id_rsa"`
 7. For `BOSH_CLIENT_SECRET` value go to the `Ops Manager->Installation Dashboard->Bosh Director tile for GCP` click on the `Credentials` pane and navigate `Bosh Commandline Credentials` then copy BOSH_CLIENT_SECRET var's value for the next steps
 8. After the above steps export the following from the terminal to ssh locally, be careful to change all necessary values
-`export BOSH_ENV_NAME=newlyCreatedEnvName
-export BOSH_CLIENT=ops_manager
-export BOSH_ENVIRONMENT=10.0.0.5 bosh
-export BOSH_CLIENT_SECRET=skdfjksj2i3u492r030rlfkp0e 
-export BOSH_CA_CERT=/var/folders/cert
-export BOSH_ALL_PROXY="ssh+socks5://YourUsername@IPFromGCP:22?private-key=/var/folders/id_rsa"
-export CREDHUB_SERVER="${BOSH_ENVIRONMENT}:8844"
-export CREDHUB_PROXY="${BOSH_ALL_PROXY}"
-export CREDHUB_CLIENT="${BOSH_CLIENT}"
-export CREDHUB_SECRET="${BOSH_CLIENT_SECRET}"
-export CREDHUB_CA_CERT="${BOSH_CA_CERT}"
-bosh vms`
+`export BOSH_ENV_NAME=newlyCreatedEnvName`
+`export BOSH_CLIENT=ops_manager`
+`export BOSH_ENVIRONMENT=10.0.0.5 bosh`
+`export BOSH_CLIENT_SECRET=skdfjksj2i3u492r030rlfkp0e `
+`export BOSH_CA_CERT=/var/folders/cert`
+`export BOSH_ALL_PROXY="ssh+socks5://YourUsername@IPFromGCP:22?private-key=/var/folders/id_rsa"`
+`export CREDHUB_SERVER="${BOSH_ENVIRONMENT}:8844"`
+`export CREDHUB_PROXY="${BOSH_ALL_PROXY}"`
+`export CREDHUB_CLIENT="${BOSH_CLIENT}"`
+`export CREDHUB_SECRET="${BOSH_CLIENT_SECRET}"`
+`export CREDHUB_CA_CERT="${BOSH_CA_CERT}"`
+`bosh vms`
