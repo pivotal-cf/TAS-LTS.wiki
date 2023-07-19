@@ -13,12 +13,28 @@
 
 1. Generate a public key:
 
-*  sudo ssh-keygen -t rsa -f /var/folders/id_rsa -C myeghiazarya@vmware.com -b 2048
-
- add it in the [GCP](https://console.cloud.google.com/home/dashboard?project=pcf-metrics-den-appwatch) appwatch project -> Compute Engine -> Metadata section
-Run the following command from terminal:
-1. sudo ssh-keygen -t rsa -f /var/folders/id_rsa -C myeghiazarya@vmware.com -b 2048
-2. pbcopy < id_rsa.pub (after copy paste it under ssh keys in  Compute Engine -> Metadata section)
-3. gcloud compute ssh --zone "us-central1-f" "colfax-ops-manager"  --tunnel-through-iap --project "pcf-metrics-den-appwatch"
-4. cat /var/tempest/workspaces/default/root_ca_certificate
-5. copy root_ca_certificate and paste it to the /var/folders/cert
+*  sudo ssh-keygen -t rsa -f /var/folders/id_rsa -C yourusername@vmware.com -b 2048
+*  pbcopy < id_rsa.pub
+*  To avoid some error regarding authentication run `sudo chmod 777 id_rsa.pub` `from /var/folders/`
+  
+1. add generated public key in the [GCP->appwatch project -> Compute Engine -> Metadata section](https://console.cloud.google.com/compute/metadata?referrer=search&hl=en&project=pcf-metrics-den-appwatch&tab=sshkeys) by clicking `Edit` then `Save` after the pasted key.
+2. Under the appropriate project (f.e appwatch) search newEnvName-ops-manager choose and navigate the `SSH` button with dropdown icon then choose `View gcloud command` and copy it.
+3. Run copied command from the terminal (f.e `gcloud compute ssh --zone "us-central1-f" "colfax-ops-manager"  --tunnel-through-iap --project "pcf-metrics-den-appwatch"`)
+4. sudo -i 
+4. `cat /var/tempest/workspaces/default/root_ca_certificate`
+5. copy `root_ca_certificate` and paste it to the `/var/folders/cert` file then `sudo chmod 777 cert` file.
+6. From envName-ops-manager VM which is located in the GCP navigate `External IP address` then copy IP to set as `BOSH_ALL_PROXY` variable's `IPFromGCP` like this: `export BOSH_ALL_PROXY="ssh+socks5://myeghiazarya@35.239.150.70:22?private-key=/var/folders/id_rsa"`
+7. For `BOSH_CLIENT_SECRET` value go to the `Ops Manager->Installation Dashboard->Bosh Director tile for GCP` click on the `Credentials` pane and navigate `Bosh Commandline Credentials` then copy BOSH_CLIENT_SECRET var's value for the next steps
+8. After the above steps export the following from the terminal to ssh locally, be careful to change all necessary values
+`export BOSH_ENV_NAME=newlyCreatedEnvName
+export BOSH_CLIENT=ops_manager
+export BOSH_ENVIRONMENT=10.0.0.5 bosh
+export BOSH_CLIENT_SECRET=skdfjksj2i3u492r030rlfkp0e 
+export BOSH_CA_CERT=/var/folders/cert
+export BOSH_ALL_PROXY="ssh+socks5://YourUsername@IPFromGCP:22?private-key=/var/folders/id_rsa"
+export CREDHUB_SERVER="${BOSH_ENVIRONMENT}:8844"
+export CREDHUB_PROXY="${BOSH_ALL_PROXY}"
+export CREDHUB_CLIENT="${BOSH_CLIENT}"
+export CREDHUB_SECRET="${BOSH_CLIENT_SECRET}"
+export CREDHUB_CA_CERT="${BOSH_CA_CERT}"
+bosh vms`
