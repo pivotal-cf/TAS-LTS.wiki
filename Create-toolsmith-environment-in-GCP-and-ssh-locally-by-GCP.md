@@ -52,3 +52,14 @@ Sometimes GCP is not moving Compute Engine->Metadata->SSH keys into newEnv-ops-m
 > Exit code 1
 
 To fix it need to manually copy `id_rsa.pub` key into newenv-ops-manager vm's `SSH Keys` section by clicking `EDIT` `ADD ITEM` then `SAVE` 
+
+# Second way to ssh VMs from ops-manager VM, which is faster.
+
+1. Just run the command copied from GCP (f.e `gcloud compute ssh --zone "us-central1-f" "colfax-ops-manager"  --tunnel-through-iap --project "pcf-metrics-den-appwatch"`)
+2. `sudo -i`
+3. > export the following after changing necessary values like the above steps described under 3 and 7 points:  
+>     export BOSH_ENV_NAME=newEnvName
+>     export BOSH_CLIENT=ops_manager
+>     export BOSH_ENVIRONMENT=10.0.0.5 bosh
+>     export BOSH_CLIENT_SECRET=R-hsqGxO0_s6CivYw5AuA4C3Wx6uqyzr
+>     export BOSH_CA_CERT=/var/tempest/workspaces/default/root_ca_certificate
