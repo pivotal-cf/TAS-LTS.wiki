@@ -53,7 +53,7 @@ Sometimes GCP is not moving Compute Engine->Metadata->SSH keys into newEnv-ops-m
 
 To fix it need to manually copy `id_rsa.pub` key into newenv-ops-manager vm's `SSH Keys` section by clicking `EDIT` `ADD ITEM` then `SAVE` 
 
-# Second way to ssh VMs from ops-manager VM, which is faster.
+# Second way to ssh VMs from the ops-manager VM, which is faster.
 
 1. Just run the command copied from GCP (f.e `gcloud compute ssh --zone "us-central1-f" "colfax-ops-manager"  --tunnel-through-iap --project "pcf-metrics-den-appwatch"`)
 2. `sudo -i`
