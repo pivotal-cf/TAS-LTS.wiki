@@ -1,6 +1,6 @@
 - [[Curriculum]] > [[Getting Started Guide]]
 - 
-- 1Password access is requested via [TOBSSRE JIRA][(https://confluence.eng.vmware.com/display/OBR/Requesting+Access+and+Permissions#RequestingAccessandPermissions-RequestingAccessandPermissionsrelatedchanges(includingde-provisioning)) ](https://jira.eng.vmware.com/browse/TOBSSRE-6210) request access to the TOBs 1Password and the aoa and aoa-legacy vault
+- 1Password access is requested via [(https://confluence.eng.vmware.com/display/OBR/Requesting+Access+and+Permissions#RequestingAccessandPermissions-RequestingAccessandPermissionsrelatedchanges(includingde-provisioning)) ](https://jira.eng.vmware.com/browse/TOBSSRE-6210) request access to the TOBs 1Password and the aoa and aoa-legacy vault
     - Install 1Password and the CLI with Homebrew 
         - brew install --cask 1password # 1password desktop agent
         - brew install --cask 1password-cli # 1Password cli
