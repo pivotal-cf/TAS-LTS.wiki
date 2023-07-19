@@ -53,4 +53,4 @@ f.e after that command you will see in the terminal all the necessary info like 
 ***
 The second way of creating a custom environment is via toolsmith on GCP where also described how ssh on it locally
 
-[Create-toolsmith-environment-and-ssh-locally-by-GCP](https://github.com/pivotal-cf/TAS-LTS/wiki/Create-toolsmith-environment-and-ssh-locally-by-GCP)
+[Create-toolsmith-environment-in-GCP-and-ssh-locally-by-GCP](https://github.com/pivotal-cf/TAS-LTS/wiki/Create-toolsmith-environment-in-GCP-and-ssh-locally-by-GCP)
