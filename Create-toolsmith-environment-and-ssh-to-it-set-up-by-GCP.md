@@ -1,9 +1,9 @@
 # **Create Custom Environment**
 * Click on [create_custom_environment](https://environments.toolsmiths.cf-app.com/create_custom_environment#:~:text=Create%20Custom%20Environment-,Create%20PAS%20on%20GCP,-Create%20PKS%20on)
-* Paste the GCP Service Account Key in the appropriate field on the right side of the page, f.e in the `1Password` search `appwatch service account key` notes in the `AOA-Legacy` folder. It will create a new environment in the GCP under appwatch project. Under which project will be created the new environment depends on the service account key.
+* Paste the GCP Service Account Key in the appropriate field on the right side of the page, f.e in the `1Password` search `appwatch service account key` notes in the `AOA-Legacy` folder. It will create a new environment in the GCP under the appwatch project. Under which project will be created the new environment depends on the service account key.
 * Choose `GCP Region` as `Central US`
 * Click on the `Validate` button
-* Choose `PCF Version`. Prefer to use the Latest version.
+* Choose `PCF Version`. Prefer to use the latest version.
 * Type your VMware email in the `Team Email` field then click on Create button
 * After `Create` you should be receiving a message sent to the specified email which contains all the necessary metadata to access a new environment. When environment creation jobs are completed you will notify by email.
 
@@ -26,15 +26,29 @@
 6. From envName-ops-manager VM which is located in the GCP navigate `External IP address` then copy IP to set as `BOSH_ALL_PROXY` variable's `IPFromGCP` like this: `export BOSH_ALL_PROXY="ssh+socks5://myeghiazarya@35.239.150.70:22?private-key=/var/folders/id_rsa"`
 7. For `BOSH_CLIENT_SECRET` value go to the `Ops Manager->Installation Dashboard->Bosh Director tile for GCP` click on the `Credentials` pane and navigate `Bosh Commandline Credentials` then copy BOSH_CLIENT_SECRET var's value for the next steps
 8. After the above steps export the following from the terminal to ssh locally, be careful to change all necessary values
- `export BOSH_ENV_NAME=newlyCreatedEnvName`
-  `export BOSH_CLIENT=ops_manager`
-  `export BOSH_ENVIRONMENT=10.0.0.5 bosh`
-  `export BOSH_CLIENT_SECRET=skdfjksj2i3u492r030rlfkp0e `
-  `export BOSH_CA_CERT=/var/folders/cert`
-  `export BOSH_ALL_PROXY="ssh+socks5://YourUsername@IPFromGCP:22?private-key=/var/folders/id_rsa"`
-  `export CREDHUB_SERVER="${BOSH_ENVIRONMENT}:8844"`
-  `export CREDHUB_PROXY="${BOSH_ALL_PROXY}"`
-  `export CREDHUB_CLIENT="${BOSH_CLIENT}"`
-  `export CREDHUB_SECRET="${BOSH_CLIENT_SECRET}"`
-  `export CREDHUB_CA_CERT="${BOSH_CA_CERT}"`
-  `bosh vms`
+     > ` copy and paste in terminal`
+>     export BOSH_ENV_NAME=newlyCreatedEnvName
+>     export BOSH_CLIENT=ops_manager
+>     export BOSH_ENVIRONMENT=10.0.0.5 bosh
+>     export BOSH_CLIENT_SECRET=skdfjksj2i3u492r030rlfkp0e 
+>     export BOSH_CA_CERT=/var/folders/cert
+>     export BOSH_ALL_PROXY="ssh+socks5://YourUsername@IPFromGCP:22?private-key=/var/folders/id_rsa"
+>     export CREDHUB_SERVER="${BOSH_ENVIRONMENT}:8844"
+>     export CREDHUB_PROXY="${BOSH_ALL_PROXY}"
+>     export CREDHUB_CLIENT="${BOSH_CLIENT}"
+>     export CREDHUB_SECRET="${BOSH_CLIENT_SECRET}"
+>     export CREDHUB_CA_CERT="${BOSH_CA_CERT}"
+>     bosh vms
+
+# **Troubleshooting**
+
+Sometimes GCP is not moving Compute Engine->Metadata->SSH keys into newEnv-ops-manager vm's `SSH Keys` section that way user may receive the following error:
+ 
+> Fetching info:
+>   Performing request GET 'https://10.0.0.5:25555/info':
+>     Performing GET request:
+>       Retry: Get "https://10.0.0.5:25555/info": Creating SOCKS5 dialer: get host key: ssh: handshake failed: ssh: unable to authenticate, attempted methods [none publickey], no supported methods remain
+
+> Exit code 1
+
+To fix it need to manually copy `id_rsa.pub` key into newenv-ops-manager vm's `SSH Keys` section by clicking `EDIT` `ADD ITEM` then `SAVE` 
