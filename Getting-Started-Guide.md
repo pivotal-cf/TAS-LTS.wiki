@@ -48,3 +48,9 @@ f.e after that command you will see in the terminal all the necessary info like 
     - ./smith renew -e env_name
 - **__Note:__** For more details about key features of the Ops Manager interface you can find [here](https://docs.pivotal.io/ops-manager/2-10/pcf-interface.html#installation-dashboard)
 - **__Note:__** Run smith --help for information about the command line options or check out the examples.
+
+
+***
+The second way of creating a custom environment is via toolsmith on GCP where also described how ssh on it locally
+
+[Create-toolsmith-environment-and-ssh-locally-by-GCP](https://github.com/pivotal-cf/TAS-LTS/wiki/Create-toolsmith-environment-and-ssh-locally-by-GCP)
