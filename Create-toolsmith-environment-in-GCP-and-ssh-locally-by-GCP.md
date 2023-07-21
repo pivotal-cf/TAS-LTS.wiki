@@ -5,7 +5,7 @@
 * Click on the `Validate` button
 * Choose `PCF Version`. Prefer to use the latest version.
 * Type your VMware email in the `Team Email` field then click on Create button
-* After `Create` you should be receiving a message sent to the specified email which contains all the necessary metadata to access a new environment. When environment creation jobs are completed you will notify by email.
+* After `Create` you should be receiving a message sent to the specified email which contains all the necessary metadata to access a new environment. When environment creation jobs are completed you will be notified by email.
 
 # ssh to the newly created environment by using provided metadata and GCP
 
