@@ -58,6 +58,7 @@ On each Metric Store VMs run the following commands and send us the outputs:
 <pre><code>cd /var/vcap/store/metric-store && du -sh * && ls -la && df -h .
 cd /var/vcap/store/metric-store/influxdb && du -sh * && ls -la
 cd /var/vcap/store/metric-store/handoff && du -sh * && ls -la
+du -sh /var/vcap/store/metric-store/influxdb/data/db/*
 </pre></code>
 
 Send the output of the following commands on each Metric Store VMs.
