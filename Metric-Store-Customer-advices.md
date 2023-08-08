@@ -70,6 +70,6 @@ curl https://localhost:6065/metrics --cacert metric_store_metrics_server_ca.crt 
 </pre></code>
 
 Install and run log meta
-<pre><code>cf log-meta --source-type application --noise --sort-by rate
-cf install-plugin -r CF-Community "log-cache"
+<pre><code>cf install-plugin -r CF-Community "log-cache"
+cf log-meta --source-type application --noise --sort-by rate
 </pre></code>
