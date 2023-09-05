@@ -88,6 +88,10 @@ git clone git@github.com:pivotal/log-store-release.git
 ```
 
 - Workflow
+    - Concourse CI/CD access
+       -  Access to `concourse.cf-denver` for example for the metric-store-log-cache team
+       - ` fly --target cf-denver login --concourse-url https://concourse.cf-denver.com/ --team-name metric-store-log-cache
+fly -t cf-denver set-team -n metric-store-log-cache --github-user user_name` 
     - PivotalTracker
         - PivotalTracker is the tool created by Pivotal for tracking work done towards "stories" (units of work, feature requests, bugs, etc.). This should feel fairly familiar if you've worked with other Kanban boards or ticketing systems. Just in case, though, here's some supplemental information about PivotalTracker
         - [PivotalTracker YouTube channel](https://www.youtube.com/user/PivotalTracker/videos)
