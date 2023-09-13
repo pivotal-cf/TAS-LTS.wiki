@@ -8,9 +8,12 @@ We should install **go-bindata** package, which is getting file params and gener
 This generated file uses in Metric Store for setting unit tests.
 Here also besides from metric-store certs and keys we should also generate localhost keys
 
-	localhost.key / openssl genrsa -out localhost.key 2048
-	localhost.csr / openssl req -new -key localhost.key -out localhost.csr
-	localhost.crt / openssl x509 -req -in localhost.csr -CA metric-store-ca.crt -CAkey metric-store-ca.key -CAcreateserial -out localhost.crt -days 3652 -sha256 -extfile ../ssl.cnf
+     #localhost.key 
+     openssl genrsa -out localhost.key 2048
+     #localhost.csr
+     openssl req -new -key localhost.key -out localhost.csr
+     #localhost.crt 
+     openssl x509 -req -in localhost.csr -CA metric-store-ca.crt -CAkey metric-store-ca.key -CAcreateserial -out localhost.crt -days 3652 -sha256 -extfile ../ssl.cnf
 We should generate after because for generating localhost.crt we use metric-store-ca.crt and metric-store-ca.key 
 
 
