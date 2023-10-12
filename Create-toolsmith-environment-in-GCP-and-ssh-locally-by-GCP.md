@@ -57,7 +57,7 @@ To fix it need to manually copy `id_rsa.pub` key into newenv-ops-manager vm's `S
 
 In some cases, you might need to log in before executing certain gcloud specific commands for the first time. After running the `gcloud auth login mailto:user@example.com` command, if you receive an error similar to the following, simply ignore it and proceed.
 
--> `gcloud auth login sboyajyan@vmware.com`
+-> `gcloud auth login username@vmware.com`
 
 `Error in sitecustomize; set PYTHONVERBOSE for traceback:`
 `NameError: name 'new_prefix' is not defined`
