@@ -55,6 +55,14 @@ To fix it need to manually copy `id_rsa.pub` key into newenv-ops-manager vm's `S
 
 # Second way to ssh VMs from the ops-manager VM, which is faster.
 
+In some cases, you might need to log in before executing certain gcloud specific commands for the first time. After running the `gcloud auth login mailto:user@example.com` command, if you receive an error similar to the following, simply ignore it and proceed.
+
+-> `gcloud auth login sboyajyan@vmware.com`
+
+`Error in sitecustomize; set PYTHONVERBOSE for traceback:`
+`NameError: name 'new_prefix' is not defined`
+`WARNING: Re-using locally stored credentials for [sboyajyan@vmware.com]. To fetch new credentials, re-run the command with the `--force` flag.`
+
 1. Just run the command copied from GCP (f.e `gcloud compute ssh --zone "us-central1-f" "colfax-ops-manager"  --tunnel-through-iap --project "pcf-metrics-den-appwatch"`)
 2. `sudo -i`
 3. > export the following after changing necessary values like the above steps described under 3 and 7 points:  
