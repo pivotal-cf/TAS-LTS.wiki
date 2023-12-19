@@ -28,13 +28,13 @@
             - `App Metrics(catalyst)` pipeline [url](https://runway-ci-sfo.eng.vmware.com/?search=team%3Aphoenix-catalyst)
             - `Metric Store` pipeline [url](https://runway-ci-sfo.eng.vmware.com/?search=team%3Aphoenix-metric-store)
             - `Log Store` pipeline [url](https://runway-ci.eng.vmware.com/teams/tanzu-log-store/pipelines/log-store). Log Store's pipeline at the moment is on the runway-ci instead of runway-ci-sfo.
+            - `Healthwatch` pipeline [url](https://runway-ci-sfo.eng.vmware.com/?search=team%3Aphoenix-healthwatch-2-2)
             - Below are the links for secrets in the vault:
               * https://runway-vault-sfo.eng.vmware.com/ui/vault/secrets/runway_concourse/show/phoenix-healthwatch-2-2/healthwatch
               * https://runway-vault-sfo.eng.vmware.com/ui/vault/secrets/runway_concourse/show/phoenix-healthwatch-2-3/healthwatch
               * https://runway-vault-sfo.eng.vmware.com/ui/vault/secrets/runway_concourse/show/phoenix-catalyst/catalyst
               * https://runway-vault-sfo.eng.vmware.com/ui/vault/secrets/runway_concourse/show/phoenix-metric-store/metric-store
               * https://runway-vault-sfo.eng.vmware.com/ui/vault/secrets/runway_concourse/show/phoenix-log-store/log-store
-            - `Healthwatch` pipeline [url](https://runway-ci-sfo.eng.vmware.com/?search=team%3Aphoenix-healthwatch-2-2)
          - Should create a google account by VMWare e-mail. Open [HelpNow+](https://help.vmware.com/create-ticket/134fca76-0819-4c43-afaa-4779e4b19944) ticket like the following
             - In the `Description` field write the following: `Need Google Apps (vmware.com Gsuite) access`
             - Add as a watcher Sargis Boyajyan and Justin Halliwill
