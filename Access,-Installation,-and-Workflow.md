@@ -28,7 +28,7 @@
             - In the `Description` field write the following: `Need Google Apps (vmware.com Gsuite) access`
             - Add as a watcher Sargis Boyajyan and Justin Halliwill
         - Need to ask to add your name to the LDAP group for log store Runway access. Reach out to someone from the Log Store team (Meri Yeghiazaryan or Gevorg Gevorgyan) to add your VMware username to the `log-store-release/ci/runway/tanzu-log-store-namespace.yaml` file
-        - Open the following links, request access to the following GSuite folders, and reach out to Piper
+        - Open the following links, request access to the following GSuite folders
             - [Observability > Projects > App Metrics > Maintenance Mode](https://drive.google.com/drive/u/0/folders/1v8jze0GjW8u1_01Z4OjzgqMxwQHIedC3)
             - [Observability > Observability Data Services > Log Store > Log-store-LTS](https://drive.google.com/drive/folders/1dCo7qWysaGg5jyZQymb0eZQIVYVE0uYR)
         - Request to the team members give access to the `CF-Denver`, `CF-log-cache`, `CF-Log-Store-cfls`, `appwatch` projects in GCP as an owner Role. **Tip**: Someone with owner permissions, such as a more senior member of the team, can get you much quicker access to this than you'd get from a support ticket.
