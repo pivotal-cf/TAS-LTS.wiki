@@ -24,7 +24,7 @@
                 - https://github.com/orgs/cloudfoundry/teams/cf-metric-store
             - Healthwatch
                 - https://github.com/pivotal/healthwatch
-         - Request access to the CI pipelines for all projects from here [here](https://runway.eng.vmware.com/namespaces. Pipeline namespace names started with the phoenix prefix. (reach out to the someone from appropriate team)
+         - Request access to the CI pipelines for all projects from [here](https://runway.eng.vmware.com/namespaces). Pipeline namespace names started with the phoenix prefix. (reach out to the someone from appropriate team)
             - `App Metrics(catalyst)` pipeline [url](https://runway-ci-sfo.eng.vmware.com/?search=team%3Aphoenix-catalyst)
             - `Metric Store` pipeline [url](https://runway-ci-sfo.eng.vmware.com/?search=team%3Aphoenix-metric-store)
             - `Log Store` pipeline [url](https://runway-ci.eng.vmware.com/teams/tanzu-log-store/pipelines/log-store)
