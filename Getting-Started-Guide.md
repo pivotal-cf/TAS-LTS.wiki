@@ -32,6 +32,8 @@ f.e after that command you will see in the terminal all the necessary info like 
         - `export OM_TARGET=https://pcf.rodered.cf-app.com`
         - `export OM_USERNAME=pivotalcf`
         - `export OM_PASSWORD=some_password` 
+    - Renew created smith environment to have it 7 days:
+    - ./smith renew -e env_name
 - Import tiles into the Ops Manager:
     - Go through the provided URL (`OM_TARGET=https...`)
     - Login to the Ops Manager by using credentials mentioned in point 5.e
