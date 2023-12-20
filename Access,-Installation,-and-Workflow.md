@@ -38,7 +38,7 @@
          - Should create a google account by VMWare e-mail. Open [HelpNow+](https://help.vmware.com/create-ticket/134fca76-0819-4c43-afaa-4779e4b19944) ticket like the following
             - In the `Description` field write the following: `Need Google Apps (vmware.com Gsuite) access`
             - Add as a watcher Sargis Boyajyan and Justin Halliwill
-        - Need to ask to add your name to the LDAP group for log store Runway access. Reach out to someone from the Log Store team (Meri Yeghiazaryan or Gevorg Gevorgyan) to add your VMware username to the `log-store-release/ci/runway/tanzu-log-store-namespace.yaml` file
+        - Need to ask to add your name to the LDAP group for log store Runway access. Reach out to someone from the Log Store team (Meri Yeghiazaryan or Gevorg Gevorgyan) to add your VMware username [here](https://runway.eng.vmware.com/namespaces/792)
         - Open the following links, request access to the following GSuite folders
             - [Observability > Projects > App Metrics > Maintenance Mode](https://drive.google.com/drive/u/0/folders/1v8jze0GjW8u1_01Z4OjzgqMxwQHIedC3)
             - [Observability > Observability Data Services > Log Store > Log-store-LTS](https://drive.google.com/drive/folders/1dCo7qWysaGg5jyZQymb0eZQIVYVE0uYR)
