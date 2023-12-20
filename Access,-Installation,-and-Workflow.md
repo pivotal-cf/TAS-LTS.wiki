@@ -3,7 +3,7 @@
 - Steps to obtain access
     - Create a GitHub account
     - Enable 2 factor authentication on it
-    - Reach out to Justin Halliwill (add as a watcher) via [HelpNow+](https://help.vmware.com/create-ticket/134fca76-0819-4c43-afaa-4779e4b19944) with the following information
+    - Reach out to Justin Halliwill / Brianne Brown (add as a watcher) via [HelpNow+](https://help.vmware.com/create-ticket/134fca76-0819-4c43-afaa-4779e4b19944) with the following information
         - Email
         - GitHub ID
         - Notice about enabled 2FA
