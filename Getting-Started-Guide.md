@@ -36,7 +36,7 @@ f.e after that command you will see in the terminal all the necessary info like 
     - ./smith renew -e env_name
 - Import tiles into the Ops Manager:
     - Go through the provided URL (`OM_TARGET=https...`)
-    - Login to the Ops Manager by using credentials mentioned in point 5.e
+    - Login to the Ops Manager by using credentials which received after the following command call `TOOLSMITHS_API_TOKEN= API_TOKEN ./smith om `
     - Go to the https://network.pivotal.io/ `SIGN IN` when you already have an account for it, otherwise click on the `JOIN` button and create a new one and fill all necessary information, after signing in search products (for example Metric Store) choose realise and downland Metric Store and App Metrics tiles.
     - Go back to Ops Manager ->  Click “Import Product” and import those files which downloaded earlier for metric-store and app-metrics.
     - Open “INSTALLATION DASHBOARD” and press “+” from the upper left side for two tiles. If you see which one has orange color, it indicates that additional configuration for the product tile is required before deployment. Click the product tile to complete its configuration. Add AZs and Networks and save:
