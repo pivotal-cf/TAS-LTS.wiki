@@ -46,6 +46,15 @@ f.e after that command you will see in the terminal all the necessary info like 
     - Get the environment from App Metrics and append env_name to the metrics.sys (for example metrics.sys.mellowapricot.cf-app.com) and go through this path.
         - Go to Ops Manager-> “INSTALLATION DASHBOARD” and click on “Small Footprint VMware Tanzu Application Service”
         - Search “credentials” then “admin” and click on it for getting login and password
+    - This instruction work for environment which was created via [smith](https://github.com/pivotal-cf/TAS-LTS/wiki/Getting-Started-Guide#:~:text=Setup%20Toolsmith%20environment%3A) command from terminal
+      * Get deployment name and ssh on the VM of the specific deployment
+      * cd ~/go/bin
+      * export TOOLSMITHS_API_TOKEN=972ff286-0252-44c0-87a8-c63c38cca101
+      * ./smith bosh -e mangotango (mangotango is env-name)
+      * export all thing which prompted in terminal after ./smith bosh -e env-name command
+      * bosh ds - to get deployment names
+      * For example: bosh -d appMetrics-d09928f5155d383ac3fb vms -to get all vms for appMetrics-d09928f5155d383ac3fb deployment
+      * For example : bosh -d appMetrics-d09928f5155d383ac3fb ssh log-store-vms/0aa4bb29-5ff3-4d84-95b8-dbbcf5abed6c    (this command is shh on the on of the log store vm of appMetrics-d09928f5155d383ac3fb deployment
 
 - **__Note:__** For more details about key features of the Ops Manager interface you can find [here](https://docs.pivotal.io/ops-manager/2-10/pcf-interface.html#installation-dashboard)
 - **__Note:__** Run smith --help for information about the command line options or check out the examples.
