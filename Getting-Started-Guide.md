@@ -11,6 +11,7 @@
         - ![1Password-TouchId](https://user-images.githubusercontent.com/26228421/223491165-628a9a8e-5a04-4df2-887a-1917d6d02e43.png)
         - Connect with CLI to allow the CLI to access the 1Password vault
         - ![1Password-CLI](https://user-images.githubusercontent.com/26228421/223491297-ffd09a63-934d-4b6b-b93d-a933794ca147.png)
+        - Reach out to Jeanette Booher and request an access to the secrets folders in 1Password
 - Install Toolsmith:
     - Install golang by these instructions: https://golang.org/doc/install 
     - In terminal call `git clone git@github.com:pivotal/smith.git && cd smith && go install`
