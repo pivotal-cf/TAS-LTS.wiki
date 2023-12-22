@@ -46,7 +46,8 @@ f.e after that command you will see in the terminal all the necessary info like 
     - Get the environment from App Metrics and append env_name to the metrics.sys (for example metrics.sys.mellowapricot.cf-app.com) and go through this path.
         - Go to Ops Manager-> “INSTALLATION DASHBOARD” and click on “Small Footprint VMware Tanzu Application Service”
         - Search “credentials” then “admin” and click on it for getting login and password
-    - This instruction work for environment which was created via [smith](https://github.com/pivotal-cf/TAS-LTS/wiki/Getting-Started-Guide#:~:text=Setup%20Toolsmith%20environment%3A) command from terminal
+
+   #   This instruction work for environment which was created via smith command from terminal
       * Get deployment name and ssh on the VM of the specific deployment
       * cd ~/go/bin
       * export TOOLSMITHS_API_TOKEN=972ff286-0252-44c0-87a8-c63c38cca101
