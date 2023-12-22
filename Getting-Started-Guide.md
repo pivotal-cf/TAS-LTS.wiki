@@ -51,7 +51,7 @@ f.e after that command you will see in the terminal all the necessary info like 
       * Get deployment name and ssh on the VM of the specific deployment
       * cd ~/go/bin
       * export TOOLSMITHS_API_TOKEN=972ff286-0252-44c0-87a8-c63c38cca101
-      * ./smith bosh -e mangotango (mangotango is env-name)
+      * ./smith bosh -e env-name
       * export all thing which prompted in terminal after ./smith bosh -e env-name command
       * bosh ds - to get deployment names
       * For example: bosh -d appMetrics-d09928f5155d383ac3fb vms -to get all vms for appMetrics-d09928f5155d383ac3fb deployment
