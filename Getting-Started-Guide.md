@@ -54,7 +54,7 @@ f.e after that command you will see in the terminal all the necessary info like 
       * export TOOLSMITHS_API_TOKEN=972ff286-0252-44c0-87a8-c63c38cca101
       * ./smith bosh -e env-name
       * export all thing which prompted in terminal after ./smith bosh -e env-name command
-      * bosh ds - to get deployment names
+      * bosh ds - to get deployment names (one deployment represents a single tile and can contain multiple VMs)
       * For example: bosh -d appMetrics-d09928f5155d383ac3fb vms -to get all vms for appMetrics-d09928f5155d383ac3fb deployment
       * For example : bosh -d appMetrics-d09928f5155d383ac3fb ssh log-store-vms/0aa4bb29-5ff3-4d84-95b8-dbbcf5abed6c    (this command is shh on the on of the log store vm of appMetrics-d09928f5155d383ac3fb deployment
 
